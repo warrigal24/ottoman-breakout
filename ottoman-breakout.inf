@@ -1,0 +1,3176 @@
+!% -~S
+!% $MAX_ABBREVS=96
+!% $OMIT_SYMBOL_TABLE=1
+!% $OMIT_UNUSED_ROUTINES=1
+!% $ZCODE_COMPACT_GLOBALS=1
+!% $ZCODE_FILE_END_PADDING=0
+!% $ZCODE_LESS_DICT_DATA=1
+!% $ZCODE_MAX_INLINE_STRING=9999
+!========================================
+! Ottoman Breakout
+! Copyright © 2026 Garry Francis
+!========================================
+!Constant DEBUG;
+
+Abbreviate "Scotty says, ~";                !    16x17, saved   222
+Abbreviate "Constantinople";                !     7x15, saved    76
+Abbreviate "You can't ";                    !    40x12, saved   388
+Abbreviate " something";                    !    21x10, saved   156
+Abbreviate "scription";                     !    15x 9, saved    96
+Abbreviate " (that's ";                     !    13x11, saved   105
+Abbreviate " you can ";                     !    17x 9, saved   110
+Abbreviate "lootenant";                     !    15x 9, saved    96
+Abbreviate "ranscript";                     !     8x 9, saved    47
+Abbreviate " and the ";                     !    21x 9, saved   138
+Abbreviate " of the ";                      !    42x 8, saved   243
+Abbreviate " in the ";                      !    44x 8, saved   255
+Abbreviate "already ";                      !    27x 8, saved   153
+Abbreviate " you're ";                      !    18x 9, saved   117
+Abbreviate " to the ";                      !    37x 8, saved   213
+Abbreviate "Ottoman ";                      !    11x 9, saved    68
+Abbreviate " on the ";                      !    27x 8, saved   153
+Abbreviate "air vent";                      !    10x 8, saved    51
+Abbreviate "There's ";                      !    25x10, saved   188
+Abbreviate " through";                      !    13x 8, saved    69
+Abbreviate "closed.";                       !     9x 8, saved    45
+Abbreviate "orridor";                       !    14x 7, saved    61
+Abbreviate "You're ";                       !    23x 9, saved   152
+Abbreviate " around";                       !    16x 7, saved    71
+Abbreviate " guard";                        !    26x 6, saved    98
+Abbreviate "prison";                        !    22x 6, saved    82
+Abbreviate " under";                        !    22x 6, saved    82
+Abbreviate " like ";                        !    26x 6, saved    98
+Abbreviate ", but ";                        !    40x 7, saved   191
+Abbreviate " with ";                        !    47x 6, saved   182
+Abbreviate ", yes?";                        !    26x 8, saved   147
+Abbreviate "ed to ";                        !    27x 6, saved   102
+Abbreviate "Scotty";                        !    46x 7, saved   221
+Abbreviate "metal ";                        !    16x 6, saved    58
+Abbreviate "mirror";                        !    16x 6, saved    58
+Abbreviate " your ";                        !    63x 6, saved   246
+Abbreviate "bucket";                        !    15x 6, saved    54
+Abbreviate " and ";                         !   102x 5, saved   300
+Abbreviate " that";                         !    79x 5, saved   231
+Abbreviate "have ";                         !    48x 5, saved   138
+Abbreviate " for ";                         !    43x 5, saved   123
+Abbreviate " from";                         !    38x 5, saved   108
+Abbreviate "thing";                         !    56x 5, saved   162
+Abbreviate "It's ";                         !    67x 7, saved   326
+Abbreviate " you ";                         !   132x 5, saved   390
+Abbreviate " the ";                         !   271x 5, saved   807
+Abbreviate "ould ";                         !    27x 5, saved    75
+Abbreviate " look";                         !    33x 5, saved    93
+Abbreviate " down";                         !    21x 5, saved    57
+Abbreviate "floor";                         !    20x 5, saved    54
+Abbreviate ". The";                         !    33x 7, saved   156
+Abbreviate "been ";                         !    22x 5, saved    60
+Abbreviate "Turk";                          !    25x 5, saved    69
+Abbreviate "side";                          !    36x 4, saved    66
+Abbreviate "You ";                          !   135x 5, saved   399
+Abbreviate "ing ";                          !   113x 4, saved   220
+Abbreviate " to ";                          !   156x 4, saved   306
+Abbreviate "n't ";                          !    74x 5, saved   216
+Abbreviate "You'";                          !    14x 6, saved    50
+Abbreviate "The ";                          !    39x 5, saved   111
+Abbreviate " of ";                          !    73x 4, saved   140
+Abbreviate "tion";                          !    30x 4, saved    54
+Abbreviate " it ";                          !    61x 4, saved   116
+Abbreviate "his ";                          !    31x 4, saved    56
+Abbreviate "ight";                          !    32x 4, saved    58
+Abbreviate "see ";                          !    38x 4, saved    70
+Abbreviate "lock";                          !    26x 4, saved    46
+Abbreviate "one ";                          !    44x 4, saved    82
+Abbreviate "here";                          !    71x 4, saved   136
+Abbreviate " is ";                          !    65x 4, saved   124
+Abbreviate " not";                          !    44x 4, saved    82
+Abbreviate "hat ";                          !    42x 4, saved    78
+Abbreviate " in";                           !    90x 3, saved    87
+Abbreviate "the";                           !   128x 3, saved   125
+Abbreviate "ome";                           !    52x 3, saved    49
+Abbreviate "out";                           !    90x 3, saved    87
+Abbreviate "it ";                           !    36x 3, saved    33
+Abbreviate ".^^";                           !    20x 6, saved    74
+Abbreviate " st";                           !    59x 3, saved    56
+Abbreviate "ing";                           !    95x 3, saved    92
+Abbreviate ". I";                           !    35x 5, saved    99
+Abbreviate "re ";                           !    77x 3, saved    74
+Abbreviate "ver";                           !    73x 3, saved    70
+Abbreviate "st ";                           !    63x 3, saved    60
+Abbreviate "all";                           !    73x 3, saved    70
+Abbreviate "and";                           !    87x 3, saved    84
+Abbreviate "ed ";                           !    96x 3, saved    93
+Abbreviate " of";                           !    27x 3, saved    24
+Abbreviate "ell";                           !    78x 3, saved    75
+Abbreviate " a ";                           !    99x 3, saved    96
+Abbreviate "ter";                           !    64x 3, saved    61
+Abbreviate "'s ";                           !    63x 4, saved   120
+Abbreviate ".~";                            !    83x 4, saved   160
+Abbreviate ". ";                            !   197x 3, saved   194
+Abbreviate ", ";                            !   188x 3, saved   185
+Abbreviate "e.";                            !    77x 3, saved    74
+
+Constant Story "Ottoman Breakout";
+Constant Headline "^Copyright (c) 2026 Garry Francis^https://warrigal.itch.io^Type ABOUT for further info and credits.^^";
+
+Array UUID_ARRAY string "UUID://ab241894-172f-4403-93ee-90b3d540b487//";
+#Ifdef UUID_ARRAY;
+#Endif;
+
+Release 1;
+Serial "261222";
+
+!Inform 6 constants
+Constant DEATH_MENTION_UNDO;
+Constant MAX_CARRIED = 10;
+Constant NO_SCORE;
+
+!PunyInform constants
+Constant CUSTOM_ABBREVIATIONS; !Uncomment if custom abbreviations used
+Constant OPTIONAL_EXTENDED_METAVERBS;
+Constant OPTIONAL_EXTENDED_VERBSET;
+Constant OPTIONAL_FULL_DIRECTIONS;
+Constant OPTIONAL_PRINT_SCENERY_CONTENTS; !Uncomment if any scenery has container or supporter
+Constant OPTIONAL_PROVIDE_UNDO;
+Constant RUNTIME_ERRORS 0;!0 for release, 2 for debug
+
+!PunyInform static messages
+Constant MSG_COMMENT_NO_TRANSCRIPT "Comment recorded. Use SCRIPT ON to save future comments in a transcript.^";
+Constant MSG_COMMENT_TRANSCRIPT "Comment recorded.^";
+Constant MSG_PARSER_NO_INPUT "You need to enter a command.";
+Constant MSG_PARSER_UNKNOWN_VERB "That's not a verb I recognise.";
+Constant MSG_SORRY_DEFAULT "Oh, don't apologise.";
+Constant MSG_WAIT_DEFAULT "Time passes...";
+
+!PunyInform dynamic messages
+Constant MSG_CLOSE_NOT_OPEN 1000;
+Constant MSG_LOCK_ALREADY_LOCKED 1001;
+Constant MSG_LOCK_CLOSE_FIRST 1002;
+Constant MSG_LOCK_KEY_DOESNT_FIT 1003;
+Constant MSG_UNLOCK_ALREADY_UNLOCKED 1004;
+Constant MSG_UNLOCK_KEY_DOESNT_FIT 1005;
+
+!Game-specific constants
+Constant AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE "As there are multiple characters here, you'll have to specify who to ";
+Constant CANT_LOCK_FROM_THIS_SIDE "You can't lock it from this side.";
+Constant CANT_LOOK_UNDER_BUNK_WHILE_ON_IT "You can't very well look under the bunk while you're on it.";
+Constant CANT_SEE_WHILE_ON_BUNK "You can't see it while you're on the bunk.";
+Constant CELL_START_DESCRIPTION " a narrow stone cell with a hard-packed earth floor. The cell is illuminated by bright sunlight streaming in through a narrow window in the south wall. This allows you to see that there's a bunk along the ";
+Constant CELL_END_DESCRIPTION " corner. The exit from the cell is via a barred door in the north wall.";
+Constant CORRIDOR_START_DESCRIPTION " a narrow east-west stone corridor with an arched roof. There are cells along the length of the southern wall, with ";
+Constant CORRIDOR_END_DESCRIPTION " You can see daylight coming from the east end of the corridor.";
+Constant GOES_EAST_TO_WEST "The tunnel goes from east to west on a gentle downward slope.";
+Constant GRATE_OUT_OF_MANHOLE " the grate out of the manhole and move it to one side.";
+Constant GRATE_UNTIL_SEATED_IN_MANHOLE " the grate until it's seated back in the manhole.";
+Constant HAVENT_BEEN_WEST_YET "You haven't been west yet.";
+Constant HIT_PIPE "You hit the pipe with a 'tap, tap, tap'.";
+Constant ITS_PRETTY_HEAVY_TRY "It's pretty heavy. Try ";
+Constant ITS_SCOTTY "It's Lance Corporal Hamish McIntyre, or ~Scotty~ to his mates.";
+Constant METAL_GRATE_PUSHED_ASIDE " metal grate blocking the manhole has been pushed aside.";
+Constant MOVED_ASIDE_TO_REVEAL_OPENING " moved aside to reveal an opening in the floor.";
+Constant PIPE_DESCRIPTION "The pipe comes out of the bottom of the sink, turns through an S-bend, then disappears through the floor beside the wall.";
+Constant PRETTY_HEAVY_BUT_MANAGE_TO "It's pretty heavy, but you manage to ";
+Constant SCOTTY_PUSHES_IT_BACK "Scotty pushes it back again and it falls on the floor. ";
+Constant TUNNEL_DESCRIPTION "You're in a circular tunnel that's lined with slimy bricks. There's a trickle of water in the bottom of the tunnel and the stench gives it away as being a sewer. ";
+Constant UNDER_BUNK_WHERE_GUARD_CANT_SEE " under the bunk where the guard can't see ";
+Constant WAIT_FOR_GUARD_TO_LEAVE "Not now, the guard can see you. Wait for him to leave.";
+
+!Replaced actions
+Replace _UpdateDarkness;
+Replace EatSub;
+Replace GoSub;
+Replace LockSub;
+Replace ShowSub;
+Replace UnlockSub;
+
+Include "globals.h";
+
+!Game-specific variables
+
+!========================================
+! Entry point routines
+!========================================
+[ ChooseObjects obj code;
+  ! Code = 0 or 1: Processing an "all"
+  if (code < 2)
+    return 0; !Accept the parser's decision
+  ! Code = 2: Disambiguation
+  if (action_to_be == ##Eat && obj has edible)
+    return 3; !Appropriate
+  return 0; !Inappropriate
+];
+
+[ InScope person i;
+  if (person == player && location == thedark)
+    objectloop(i in real_location)
+      if (i has moved)
+        PlaceInScope(i);
+  rfalse;
+];
+
+[ LibraryMessages p_msg p_arg_1 p_arg_2;
+  switch (p_msg)
+  {
+    MSG_CLOSE_NOT_OPEN:
+      print_ret (CTheyreOrIts)noun, " already closed.";
+    MSG_LOCK_ALREADY_LOCKED:
+      print_ret (CTheyreOrIts)noun, " already locked.";
+    MSG_LOCK_CLOSE_FIRST:
+      "You'll have to close ", (ItOrThem)noun, " first.";
+    MSG_LOCK_KEY_DOESNT_FIT:
+      print_ret (The)second, " ", (DoOrDoes)second, "n't fit the lock.";
+    MSG_UNLOCK_ALREADY_UNLOCKED:
+      print_ret (CTheyreOrIts)noun, " already unlocked.";
+    MSG_UNLOCK_KEY_DOESNT_FIT:
+      print_ret (The)second, " ", (DoOrDoes)second, "n't fit the lock.";
+  }
+  p_arg_1 = p_arg_2;
+];
+
+[ NewRoom;
+  if (real_location == room09 && selected_direction == d_to)
+    "Scotty says, ~Welcome back to the sweet smell of the Turkish sewers, lootenant.~^";
+  if (real_location == room10 && selected_direction == u_to)
+    "Scotty says, ~I'll stay here lootenant. Don't let the Turks see ye.~^";
+  if (real_location == room10 or room11)
+    rfalse;
+  if (scotty hasnt scenery)
+  {
+    move scotty to real_location;
+    "Scotty follows you.^";
+  }
+];
+
+Include "puny.h";
+
+!========================================
+! Initialisation
+!========================================
+[ Initialise;
+  location = your_bunk;
+  lookmode = 2;
+  move uniform to player;
+  no_implicit_actions = true;
+  player.description = "Your name is Lachlan O'Donnell. You're a lieutenant in the Australian Imperial Force (AIF) commanding a company of about 120 men. You were ordered to take out a Turkish machine gun post, so you took four of your men with you, but things ended badly.";
+  StartDaemon(your_pipe);
+  thedark.description = "It's dark down here, too dark to see anything clearly.";
+  "^As you lay on your bunk, you couldn't help dwelling on the stupidity of the British high command. To start off with, they thought it was a good idea to raid the Gallipoli Peninsula. Maybe it was, maybe it wasn't, but the Australian and New Zealand troops had landed at Ari Burnu where they were faced by steep cliffs, narrow ridges and dense scrub. You heard rumours that the landing should have been at Gaba Tepe, a mile or two further to the south, where the terrain was more gentle.^^The stuff-up had given the Ottoman Turks time to regroup and defend the cliff tops. They proved to be worthy adversaries. They were defending their homeland, after all, and you were the invaders.^^The following months led to fierce trench warfare and thousands of lives were lost on both sides.^^Night time raids were common. The major had ordered you to conduct a night raid to take out an Ottoman machine gun post, but things turned out badly when one of your men stepped on a mine. This attracted machine gun fire and the rest of you got caught up in the barbed wire. You received a head wound and woke up in this prison cell, not knowing how much time had passed.^^'Tap, tap, tap.'^^What was that?^";
+];
+
+!========================================
+! Classes
+!========================================
+!----------------------------------------
+! Cell door class
+!----------------------------------------
+Class CellDoorClass
+with
+  parse_name
+  [ nw i flag;
+    nw = NextWord();
+    while (nw == 'heavy' or 'barred' or 'cell' or 'door' or 'horizontal' or 'strips' or 'of' or 'iron')
+    {
+      i++;
+      if (nw == 'cell')
+        flag++;
+      nw = NextWord();
+    }
+    if (i == flag)
+      return 0;
+    return i;
+  ],
+  description
+  [;
+    print "The door consists of vertical iron bars that go from floor to ceiling. These are welded to horizontal strips of iron that are hinged to the west wall. It contains a lock on the outside. The door is currently ";
+    if (self has open)
+      "open.";
+    else
+      "closed.";
+  ],
+  with_key keys,
+has door openable lockable locked scenery;
+
+!----------------------------------------
+! Bunk class
+!----------------------------------------
+Class BunkClass
+with
+  name 'simple' 'wooden' 'bunk' 'bed',
+  description
+  [;
+    print "It's a simple wooden bunk. No expense was spared when furnishing the Ottoman Hilton. ";
+    <<Search self>>;
+  ],
+  after
+  [;
+    Enter:
+      "You get onto the bunk.";
+    Exit:
+      "You get off the bunk.";
+  ],
+has enterable static supporter;
+
+!----------------------------------------
+! Pillow class
+!----------------------------------------
+Class PillowClass
+with
+  name 'lumpy' 'pillow',
+  description "It's a somewhat lumpy pillow that's no doubt filled with straw.",
+  before
+  [;
+    Attack, Cut, Open:
+      "Trust me. There is nothing inside the pillow apart from lumpy straw.";
+    LookUnder:
+      if (parent(self) ofclass BunkClass)
+        "The only thing hiding under the pillow is the bunk.";
+    Take:
+      "You have no need for a pillow.";
+    Touch:
+      "It feels lumpy.";
+  ],
+has;
+
+!----------------------------------------
+! Blanket class
+!----------------------------------------
+Class BlanketClass
+with
+  name 'scratchy' 'prickly' 'blanket',
+  description "It's a scratchy blanket that must be standard issue for all armies around the world.",
+  before
+  [;
+    LookUnder:
+      if (parent(self) ofclass BunkClass)
+        "The only thing under the blanket is the bunk.";
+    Take:
+      "You have no need for a blanket.";
+    Touch:
+      "It feels very prickly.";
+  ],
+has;
+
+!----------------------------------------
+! Shelf class
+!----------------------------------------
+Class ShelfClass
+with
+  name 'shelf',
+  description
+  [;
+    print "It's just a simple wooden shelf. ";
+    <<Search self>>;
+  ],
+  before
+  [;
+    LookUnder:
+      "You can see the bottom of the sink with a pipe coming out of it.";
+  ],
+has scenery supporter;
+
+!----------------------------------------
+! Sink class
+!----------------------------------------
+Class SinkClass
+with
+  name 'rusty' 'tin' 'sink' 'basin',
+  description
+  [;
+    print "It's a rusty tin sink that looks like it hasn't been cleaned for a hundred years. There's no plug and the plug hole drains directly into a metal pipe. ";
+    <<Search self>>;
+  ],
+  before
+  [;
+    LookUnder:
+      "There's a pipe under the sink.";
+    Receive:
+      if (noun ~= water)
+        "The sink is for water, not ", (a)noun, ".";
+  ],
+has container open static;
+
+!----------------------------------------
+! Tap class
+!----------------------------------------
+Class TapClass
+with
+  name 'brass' 'tap',
+  description "It's just a brass tap that allows you to wash your face and hands or get a drink of water. It's currently turned off, but you can DRINK WATER if you want to get a drink.",
+  before
+  [;
+    SwitchOff:
+      "It's already turned off.";
+    SwitchOn:
+      print "You turn the tap on";
+      if (self in your_shelf && cloth hasnt scenery)
+        print ", the pipe starts rattling";
+      print " and the water flows down the plug hole. As you feel like you're wasting precious water, you turn it off again";
+      if (self in your_shelf && cloth hasnt scenery)
+        print ". When you do, the rattling stops";
+      ".";
+  ],
+has static;
+
+!----------------------------------------
+! Plug hole class
+!----------------------------------------
+Class PlugHoleClass
+with
+  name 'plug' 'hole',
+  description "You peer into the plug hole hoping to find something to help your escape, but you're sadly disappointed.",
+has static;
+
+!----------------------------------------
+! Pipe class
+!----------------------------------------
+Class PipeClass
+with
+  name 'metal' 'pipe' 'pipes',
+  description PIPE_DESCRIPTION,
+  before
+  [;
+    Attack:
+      if (CantHitPipe())
+        rtrue;
+      print_ret (string)HIT_PIPE;
+    Search:
+      <<Examine self>>;
+  ],
+has scenery;
+
+!========================================
+! Inventory
+!========================================
+!----------------------------------------
+! Uniform
+!----------------------------------------
+Object uniform "uniform"
+with
+  article "your",
+  name 'uniform' 'khaki' 'service' 'dress' 'tunic',
+  description "You're wearing your khaki service dress with four large outer pockets, the Rising Sun badge on the collar and two pips on the epaulettes to indicate your rank. You replaced your slouch hat with a tin hat when you set out on the raid, but that's been lost somewhere. Your webbing and weapons have been confiscated by the Turks.",
+  before
+  [;
+    Receive:
+      "You can't put anything on your uniform.";
+    Disrobe:
+      "Don't be silly. You can't run around naked in a war zone.";
+  ],
+  add_to_scope collar epaulettes,
+has clothing supporter worn;
+
+!----------------------------------------
+! Pockets
+!----------------------------------------
+Object pockets "pockets" uniform
+with
+  article "your",
+  name 'four' '4//' 'large' 'outer' 'pocket' 'pockets',
+  description
+  [;
+    print "The pockets are sewn to your tunic. ";
+    <<Search self>>;
+  ],
+has container open pluralname static;
+
+!----------------------------------------
+! Notebook
+!----------------------------------------
+Object notebook "notebook" pockets
+with
+  name 'small' 'notebook',
+  description
+  [;
+    print "It's a small notebook that you take with you to record the actions of you and your men. Several of your men have been ~mentioned in despatches~ or awarded for gallantry as a result of these notes.";
+    if (self hasnt general)
+      print " You suddenly have a thought. You should read these to make sure there's no information that the Turks can use.";
+    "";
+  ],
+  before
+  [;
+    Read:
+      if (self in pockets)
+        "You can't very well read it while it's in your pocket.";
+      if (self hasnt general)
+        print "When you open the notebook to read it, a cold shiver runs down your spine. ";
+      give self general;
+      "The Turks have torn out any pages with writing on them in case they held any information on upcoming attacks. Fortunately for you, they only contained information on past actions, not future ones.";
+  ],
+has;
+
+!----------------------------------------
+! Collar
+!----------------------------------------
+Object collar "collar"
+with
+  name 'collar' 'general' 'service' 'badge' 'rising' 'sun' 'radiating' 'sun-like' 'rays' 'bayonets' 'crown',
+  description "Your collar sports the General Service Badge of the Australian Imperial Force (AIF). It's also known as the Rising Sun badge, as it features radiating sun-like rays and bayonets around a crown.",
+  before
+  [;
+    Take:
+      "No can do. The badge is attached to your collar and the collar is part of your tunic.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Epaulettes
+!----------------------------------------
+Object epaulettes "epaulettes"
+with
+  name 'two' 'pips' 'epaulettes',
+  description "Your epaulettes have two pips, indicating your rank as a lieutenant.",
+  before
+  [;
+    Take:
+      "No way. The pips are clipped to your epaulettes and the epaulettes are sewn to your tunic.";
+  ],
+has pluralname scenery;
+
+!----------------------------------------
+! Head wound
+!----------------------------------------
+Object "bandaged head"
+with
+  name 'bandage' 'bandaged' 'dressing' 'head' 'forehead' 'wound',
+  description "I'm afraid you can't see your own head unless you look in a mirror.",
+  before
+  [;
+    Take:
+      "Leave your head alone and leave the bandage in place.";
+    Touch:
+      "When you feel your head, you can tell that it's wrapped in a bandage, so leave it alone or the wound may start bleeding or get infected.";
+  ],
+  found_in
+  [;
+    rtrue;
+  ],
+has scenery;
+
+!========================================
+! Room 1: Your Cell
+!========================================
+Object room01 "Your Cell"
+with
+  description
+  [;
+    print "You're ";
+    if (your_cell_door hasnt open)
+      print "confined to";
+    else
+      print "in";
+    print_ret (string)CELL_START_DESCRIPTION, "east wall and a small shelf in the northeast", (string)CELL_END_DESCRIPTION;
+  ],
+  n_to your_cell_door,
+  before
+  [;
+    Hint:
+      if (player in your_bunk)
+        "Get up sleepy head.";
+      if (cloth in nothing)
+        "Examine the pipe.";
+      if (cloth has scenery)
+        "Get the cloth.";
+      if (stone in nothing)
+        "Unwrap the cloth.";
+      if (your_pipe.state == 0)
+        "Tap on the pipe with something hard.";
+      if (your_pipe.state == 1)
+        "Wait for the Morse code message to finish.";
+      if (cover in nothing)
+        "Do what the Morse code said to do.";
+      if (guard notin location && plate in nothing)
+        "Listen to what happens in the corridor and wait for the guard to deliver your meal.";
+      if (guard in location)
+        "Talk to the guard and ask him about lots of stuff, then wait for him to leave.";
+      if (cover has scenery)
+        "Unscrew the cover with something that's like a screwdriver.";
+      if (inscription hasnt general)
+        "Tell Scotty about the inscription.";
+      if (mirror hasnt general)
+        "Get the mirror and show Scotty the inscription or reflect it in the mirror.";
+      if (TestScope(mirror))
+        "Give the mirror back to Scotty or put it in the air vent.";
+      if (wire has scenery)
+        "Did you examine the bucket and the handle? Try getting the handle and do what is suggested.";
+      if (wire hasnt general)
+        "Give the wire handle to Scotty or put it in the air vent.";
+      "Get out of here before the guards return. Scotty will follow you.";
+    Listen:
+      if (your_pipe.state == 0)
+        "The tapping has stopped for the moment.";
+      if (your_pipe.state == 1 && your_pipe.time_left > 1 && your_pipe.time_left < 5)
+        "Someone is sending Morse code.";
+  ],
+has light;
+
+!----------------------------------------
+! Stone cell (floating object)
+!----------------------------------------
+Object "narrow stone cell"
+with
+  name 'narrow' 'stone' 'cell',
+  description "This narrow cell looks like it's hundreds of years old. It's made from huge stone blocks that look impenetrable.",
+  before
+  [;
+    Exit:
+      <<Go FAKE_N_OBJ>>;
+  ],
+  found_in room01 room04 room06,
+has scenery;
+
+!----------------------------------------
+! Stone blocks (floating object)
+!----------------------------------------
+Object "stone blocks"
+with
+  name 'huge' 'stone' 'block' 'blocks' 'mortar' 'walls',
+  description "The stone blocks that constitute the walls of the cell are packed tightly with little to no visible mortar.",
+  found_in room01 room04 room06,
+has pluralname scenery;
+
+!----------------------------------------
+! Hard-packed earth floor (floating object)
+!----------------------------------------
+Object "floor"
+with
+  name 'hard-packed' 'earth' 'floor',
+  description "The earth floor has been packed hard over hundreds of years by the feet of the prisoners that occupied these cells before you. It's now as hard as concrete.",
+  before
+  [;
+    Dig:
+      "You'd need something like a shovel or a pick axe if you're thinking of digging your way out, but the guards would be sure to notice before you got very far.";
+  ],
+  found_in room01 room04 room06,
+has scenery;
+
+!----------------------------------------
+! Window (floating object)
+!----------------------------------------
+Object "narrow window"
+with
+  name 'narrow' 'window' 'south' 'wall',
+  description "There's a narrow window in the south wall. It's barely wide enough to squeeze through, but just in case you had any ideas of doing that, it has vertical iron bars to prevent you. When you look through the window, you can see no man's land far to the south.",
+  found_in room01 room04 room06,
+has scenery;
+
+!----------------------------------------
+! Iron bars (floating object)
+!----------------------------------------
+Object "iron bars"
+with
+  name 'vertical' 'iron' 'bars',
+  description "The iron bars are about 3/4~ in diameter, so you would need the strength of Hercules to bend them. The last time you checked, you weren't Hercules.",
+  before
+  [;
+    Attack:
+      <<Examine self>>;
+  ],
+  found_in room01 room02 room03 room04 room05 room06,
+has pluralname scenery;
+
+!----------------------------------------
+! Sunlight (floating object)
+!----------------------------------------
+Object "sunlight"
+with
+  name 'sunlight' 'light' 'bright',
+  description "The sunlight is very bright, but it allows you to get your bearings, so you can tell that the window is in the south wall.",
+  found_in room01 room04 room06,
+has scenery;
+
+!----------------------------------------
+! No man's land
+!----------------------------------------
+Object "no man's land"
+with
+  name 'no' 'man^s' 'land' 'small' 'craters',
+  description "No man's land is the neutral zone between the Allied troops far to the south and the nearby Ottoman Turkish troops. It's covered in craters like the surface of the moon.",
+  found_in room01 room04 room06 room13,
+has scenery;
+
+!----------------------------------------
+! Your cell door (floating object)
+!----------------------------------------
+Object your_cell_door "cell door"
+class CellDoorClass
+with
+  door_dir
+  [;
+    if (self in room01)
+      return n_to;
+    else
+      return s_to;
+  ],
+  door_to
+  [;
+    if (self in room01)
+      return room02;
+    else
+      return room01;
+  ],
+  before
+  [;
+    Lock:
+      if (self in room01)
+        print_ret (string)CANT_LOCK_FROM_THIS_SIDE;
+  ],
+  found_in room01 room02,
+has door lockable locked openable scenery;
+
+!----------------------------------------
+! Your bunk
+!----------------------------------------
+Object your_bunk "bunk" room01
+class BunkClass
+with
+  before
+  [;
+    LookUnder:
+      if (player in self)
+        print_ret (string)CANT_LOOK_UNDER_BUNK_WHILE_ON_IT;
+      give self general;
+      print "The sun casts a shadow from the bunk, making it hard to see. However, you can make out an inscription on the wall.";
+      if (your_pipe.state > 1 && cover in nothing)
+      {
+        move cover to location;
+        move screws to location;
+        StopDaemon(your_pipe); !Scotty goes quiet
+        StartDaemon(guard); !Guard approaches
+        " Oh, wait, as your eyes adjust to the shadow, you see a metal cover on the wall beneath the bunk. You wouldn't have noticed it if not for the Morse code message. You tap on the cover to indicate that you've found it.";
+      }
+      if (cover notin nothing)
+      {
+        print " You can also see ";
+        if (cover has scenery)
+          print "a metal cover screwed to the wall.";
+        else
+          print "an air vent.";
+      }
+      "";
+  ],
+has enterable static supporter;
+
+!----------------------------------------
+! Your pillow
+!----------------------------------------
+Object "pillow" your_bunk
+class PillowClass;
+
+!----------------------------------------
+! Your blanket
+!----------------------------------------
+Object "blanket" your_bunk
+class BlanketClass;
+
+!----------------------------------------
+! Shadow (floating object)
+!----------------------------------------
+Object "shadow"
+with
+  name 'shadow',
+  description "The shadow of the bunk is cast by the bright sunlight shining through the window.",
+  found_in room01 room04 room06,
+has scenery;
+
+!----------------------------------------
+! Inscription
+!----------------------------------------
+Object inscription "inscription" room01
+with
+  name 'inscription' 'turkish' 'writing' 'diacritical' 'marks' 'letters',
+  description
+  [;
+    if (player in your_bunk)
+      print_ret (string)CANT_SEE_WHILE_ON_BUNK;
+    "It looks like Turkish, but it's very old and worn.";
+  ],
+  before
+  [;
+    Read:
+      print "It looks like 'MUTFAGIN ALTINDAKI TUNEL' with diacritical marks over a couple of the letters.";
+      if (scotty notin location)
+        print " You wish Scotty was here. He can read a bit of Turkish.";
+      if (self has general)
+        print " Scotty said it means 'tunnel under kitchen'.";
+      "";
+    Reflect:
+      if (second == nothing && mirror in player)
+      {
+        print "(with the shaving mirror)^";
+        second = mirror;
+      }
+      if (second == nothing)
+        "You don't have anything to reflect it with.";
+      if (second ~= mirror)
+        print_ret (The)second, " ", (DoOrDoes)second, "n't have a reflective surface.";
+      give mirror general;
+      "Scotty looks at the reflection of the inscription in the mirror. ~It's hard to make out because it's old and worn and I'm looking at it backwards, but I think it says 'tunnel under kitchen'.~^^Scotty pauses for a moment. ~I have an idea. Can ye give me back the mirror?~";
+  ],
+has scenery;
+
+!----------------------------------------
+! Metal cover
+!----------------------------------------
+Object cover "metal cover"
+with
+  name 'metal' 'cover' 'holes' 'four' '4//' 'corners',
+  description
+  [;
+    if (player in your_bunk)
+      print_ret (string)CANT_SEE_WHILE_ON_BUNK;
+    print "It's a flat metal cover ";
+    if (self has scenery)
+      "screwed to the wall by four screws.";
+    else
+      "with holes in its four corners where the screws were removed.";
+  ],
+  before
+  [;
+    Take:
+      "Leave it", (string)UNDER_BUNK_WHERE_GUARD_CANT_SEE, "it.";
+    Unscrew:
+      if (self hasnt scenery)
+        "It's already unscrewed.";
+      if (guard in location)
+        print_ret (string)WAIT_FOR_GUARD_TO_LEAVE;
+      if (second == nothing && knife in player)
+      {
+        print "(with the bread knife)^";
+        second = knife;
+      }
+      if (second == nothing)
+        "You can't unscrew it with your fingers.";
+      if (second notin player)
+        "You don't have ", (the)second, ".";
+      if (second ~= knife)
+        "You can't unscrew the cover with ", (the)second, ".";
+      give self ~scenery;
+      give screws ~scenery;
+      give vent ~absent;
+      MoveFloatingObjects();
+      move scotty to location;
+      "You use the rounded tip of the knife to unscrew the metal cover from the wall. When all four screws have been removed, it clatters to the floor. A voice from the next cell whispers, ~Hey, keep the noise down laddie or the guards will hear ye.~ You'd recognise that thick Scottish accent anywhere. ", (string)ITS_SCOTTY, "^^~Scotty, is that you?~^^~Ye bet your sweet bippy it is, lootenant.~ Scotty always calls you ~lootenant~, rather than ~leftenant~.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Screws
+!----------------------------------------
+Object screws "screws"
+with
+  article "four",
+  name 'four' '4//' 'screw' 'screws',
+  description
+  [;
+    if (player in your_bunk)
+      "You can't see them while you're on the bunk.";
+    "There's four of them.";
+  ],
+  before
+  [;
+    Take:
+      "Leave them", (string)UNDER_BUNK_WHERE_GUARD_CANT_SEE, "them.";
+    Unscrew:
+      print "(trying the cover)^";
+      <<Unscrew cover second>>;
+  ],
+has pluralname scenery;
+
+!----------------------------------------
+! Air vent (floating object)
+!----------------------------------------
+Object vent "air vent"
+with
+  name 'air' 'vent' 'duct' 'horizontal' 'slats',
+  description
+  [;
+    if (parent(player) ofclass BunkClass)
+      print_ret (string)CANT_SEE_WHILE_ON_BUNK;
+    "The air vent consists of horizontal slats about a foot wide.";
+  ],
+  before
+  [;
+    Receive:
+      if (scotty hasnt scenery)
+        "Scotty says, ~Stop wasting time lootenant. We need to get out of here before any of the guards come back.~";
+      if (noun == plate or knife)
+      {
+        move noun to location;
+        "Scotty pushes ", (the)noun, " back through the air vent. ~Leave it in your cell lootenant. The guard will be back to collect it later.~";
+      }
+      if (noun ~= mirror or wire or notebook)
+        print_ret (The)noun, " won't fit through the air vent.";
+      move noun to room04;
+      print "You push ", (the)noun, " through the air vent.^^";
+      if (noun == mirror)
+      {
+        print "Scotty says, ~Thanks, lootenant~, then goes quiet for a while.^^Moments later he returns. ~I used the mirror to look up and down the corridor. The guard left the keys on a hook outside my cell, but I cannae reach them. Do ye have anythin' long, like a long stick or a wire or somethin' like that?";
+        if (self has general)
+          print " What aboot that wire handle you pushed through before?";
+        "~";
+      }
+      if (noun == wire)
+      {
+        if (mirror hasnt general && mirror notin room04)
+        {
+          give self general;
+          move noun to location;
+          print_ret (string)SCOTTY_PUSHES_IT_BACK, "~What am I supposed to do with that?~";
+        }
+        give wire general;
+        give scotty ~scenery;
+        give your_cell_door ~locked open;
+        move keys to scotty;
+        move scotty to room01;
+        "Scotty says, ~That should do the trick.~^^There's another long pause, then you hear the keys fall on the floor and some muffled swearing. Scotty must have dropped them. As you strain your ears to listen, you hear the keys being dragged along the floor, followed by the squeaking of a cell door. Moments later, you hear a key in your lock, the door swings open and Scotty steps in holding the keys in his left hand. He gives you a salute and a big smile. ~Lance Corporal Scotty McIntyre reporting for dooty, sir.~";
+      }
+      if (noun == notebook)
+      {
+        move noun to location;
+        print_ret (string)SCOTTY_PUSHES_IT_BACK, "~I dinnae have a pencil, so a notebook's no good to me.~";
+      }
+  ],
+  found_in room01 room04,
+has absent scenery;
+
+!----------------------------------------
+! Your shelf
+!----------------------------------------
+Object your_shelf "shelf" room01
+class ShelfClass;
+
+!----------------------------------------
+! Your sink
+!----------------------------------------
+Object your_sink "sink" your_shelf
+class SinkClass;
+
+!----------------------------------------
+! Your tap
+!----------------------------------------
+Object "tap" your_shelf
+class TapClass;
+
+!----------------------------------------
+! Water (floating object)
+!----------------------------------------
+Object water "water"
+with
+  name 'water',
+  description "There's no water in the sink, as there's no plug hole. If you want a drink, just say DRINK WATER.",
+  before
+  [;
+    Drink:
+      print "You turn the tap on and ";
+      if (self in room01 && cloth hasnt scenery)
+        print "the pipe starts rattling. You ";
+      print "scoop the running water into your mouth. It's refreshing, but has a distinctly mineral taste. You turn the tap off when you're finished";
+      if (self in room01 && cloth hasnt scenery)
+        print " and the rattling stops";
+      ".";
+  ],
+  found_in room01 room04 room06,
+has scenery;
+
+!----------------------------------------
+! Your plug hole
+!----------------------------------------
+Object "plug hole" your_sink
+class PlugHoleClass;
+
+!----------------------------------------
+! Your pipe
+!----------------------------------------
+! Pipe states:
+! 0 = tapping, set to 1 when you respond
+! 1 = sending Morse code, set to 2 when it's finished so you can find cover
+! 2 = waiting for you to find cover
+Object your_pipe "pipe" room01
+class PipeClass
+with
+  description
+  [;
+    print (string)PIPE_DESCRIPTION;
+    if (cloth in nothing)
+    {
+      move cloth to location;
+      print " As you follow the path of the pipe down the wall, you notice a cloth stuffed between the wall and the pipe.";
+    }
+    "";
+  ],
+  before
+  [;
+    Attack:
+      if (CantHitPipe())
+        rtrue;
+      print (string)HIT_PIPE;
+      if (self.state == 0)
+      {
+        self.state = 1;
+        self.time_left = 0;
+        print " The tapping from the other end of the pipe stops for a moment.";
+      }
+      "";
+    Search:
+      <<Examine self>>;
+  ],
+  daemon
+  [;
+    self.time_left++;
+    if (self.state == 0)
+    {
+      if (self.time_left % 5 == 0)
+      {
+        print "^'Tap, tap, tap.'";
+        switch (self.time_left / 5)
+        {
+          1: " There it is again.";
+          2: " It sounds metallic.";
+          3: " It must be coming from the pipes.";
+          4: " It sounds like someone's trying to communicate with you.";
+          5: " There must be another prisoner in the next cell.";
+          6: " You should try to respond.";
+        }
+        "";
+      }
+    }
+    if (self.state > 0)
+    {
+      switch (self.time_left)
+      {
+        2:"^You hear more tapping on the pipe. You recognise it as Morse code: dit dah dit dit (that's L), dah dah dah (that's O), dah dah dah (that's another O), dah dit dah (that's K).";
+        3:"^There's a short pause: dit dit dah (that's U), dah dit (that's N), dah dit dit (that's D), dit (that's E), dit dah dit (that's R).";
+        4:self.state = 2;
+          print "^There's another short pause: dah dit dit dit (that's B), dit dit dah (that's U), dah dit (that's N), dah dit dah (that's K), then the tapping stops, perhaps to give you a chance to act on the message.";
+          if (your_bunk has general)
+            print "^^You've already looked under the bunk, but only found an inscription. Maybe you should try again in case you missed something.";
+          "";
+        9:self.time_left = 0;
+      }
+    }
+  ],
+  state 0,
+  time_left 3,
+has scenery;
+
+!----------------------------------------
+! Cloth
+!----------------------------------------
+Object cloth "cloth"
+with
+  name 'plain' 'cloth' 'dirty' 'stained' 'handkerchief' 'hankie',
+  description
+  [;
+    print "It's a plain cloth, possibly a handkerchief, that's now dirty and stained.";
+    if (self has scenery)
+      " It looks like someone stuffed it behind the pipe, either to hide something or to stop the pipe rattling.";
+    if (stone in nothing)
+      print " It seems to be wrapped around something.";
+    "";
+  ],
+  before
+  [;
+    Open:
+      if (self has scenery)
+        "You can't unwrap it while it's stuffed behind the pipe.";
+      if (stone notin nothing)
+        "You've already unwrapped it. There's nothing more to find.";
+      move stone to location;
+      "When you unwrap the cloth, a stone falls on the floor.";
+    Take:
+      if (self has scenery)
+      {
+        give self ~scenery;
+        move self to player;
+        update_moved = true;
+        "As you pull the cloth out from between the wall and the pipe, you notice that it's wrapped around something hard.";
+      }
+    Touch:
+      if (stone in nothing)
+        "It's wrapped around something hard.";
+      else
+        "It's soft, as you would expect a cloth to feel.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Stone
+!----------------------------------------
+Object stone "stone"
+with
+  name 'stone',
+  description
+  [;
+    print "It's just a stone";
+    if (your_pipe.state == 0)
+      print ", but it could be used to tap on the pipe";
+    ".";
+  ],
+has;
+
+!----------------------------------------
+! Bucket
+!----------------------------------------
+Object bucket "bucket" room01
+with
+  name 'tin' 'bucket' 'toilet',
+  description
+  [;
+    print "It's a tin bucket ";
+    if (wire has scenery)
+      print "with a wire handle ";
+    "that serves as your toilet. As you haven't been here for very long, it isn't very full. Nevertheless, it smells pretty bad, so it's pushed into the northwest corner of the cell, as this is the furthest point from your bunk.";
+  ],
+  before
+  [;
+    Pull, Push, Take:
+      "No, thanks. You're quite happy leaving it where it is.";
+    Search:
+      "Use your imagination. I'm sure you can envisage what's in a bucket used as a toilet.";
+  ],
+has container open static;
+
+!----------------------------------------
+! Wire handle
+!----------------------------------------
+Object wire "wire handle" room01
+with
+  name 'wire' 'handle',
+  description
+  [;
+    print "It's the wire handle ";
+    if (self hasnt scenery)
+      print "that was ";
+    print "attached to your bucket.";
+    if (self has general)
+      print " It's been straightened out and a hook bent into one end.";
+    "";
+  ],
+  before
+  [;
+    Attach:
+      if (self has scenery)
+        "It's already attached to the bucket.";
+      if (second == nothing && bucket in location)
+      {
+        print "(to the bucket)^";
+        second = bucket;
+      }
+      if (second == nothing)
+        "You'll have to tell me what to attach it to.";
+      if (second ~= bucket)
+        "You can't attach the wire handle to ", (the)second, ".";
+      print "You ";
+      if (self has general)
+      {
+        give self ~general;
+        print "bend it back into shape and ";
+      }
+      give self scenery;
+      move self to location;
+      "attach it back to the bucket.";
+    Detach:
+      if (self hasnt scenery)
+        "You've already detached it.";
+      if (second == nothing && bucket in location)
+      {
+        print "(from the bucket)^";
+        second = bucket;
+      }
+      give self ~scenery;
+      move self to player;
+      update_moved = true;
+      "You hold your breath and detach the wire handle from the bucket, being careful not to spill the contents.";
+    Take:
+      if (self has scenery)
+        "You can't. It's attached to the bucket, although you could probably detach it if you wanted to.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Yellow liquid
+!----------------------------------------
+Object "yellow liquid" bucket
+with
+  name 'yellow' 'liquid' 'pee' 'piss' 'urine',
+  description "I think you can guess what it is.",
+  before
+  [;
+    Drink:
+      "You're not taking this very seriously, are you? If you want a drink, use the tap.";
+    Smell:
+      "It smells like urine, because that's exactly what it is.";
+    Take:
+      "You've heard of 'taking the piss', but there's no need to do it literally.";
+  ],
+has static;
+
+!----------------------------------------
+! Scotty
+!----------------------------------------
+Object scotty "Scotty"
+with
+  name 'scotty' 'lance' 'corporal' 'hamish' 'mcintyre',
+  description
+  [;
+    if (self has scenery)
+      "As you can't see him, it's a bit hard to describe him.";
+    print (string)ITS_SCOTTY, " He has a thick crop of curly red hair, freckles and is a little on the pudgy side. His leg is bandaged";
+    if (keys in self)
+      print " and he's holding a ring of keys";
+    ".";
+  ],
+  life
+  [;
+    Ask:
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'ahmet':
+          "~Ahmet cannae understand English, so he dinnae say much. He empties the buckets once a day.~";
+        'bandage', 'leg':
+          "He looks down at his bandaged leg, as though he hadn't seen it before. ~I copped one in the leg. The Turks fixed it up, but it hurts like hell. I'll live.~";
+        'bed', 'bunk':
+          "~Those Turks sure know how to torture ye laddie. Just stick ye in one of them bunks.~";
+        'bluey':
+          "~Bluey stepped on a land mine, then all hell broke loose. I didn't see him again, so I assume the poor bugger is singin' with the angels.~";
+        'bucket', 'buckets':
+          "~I dinnae like peein' in a bucket, but it's better than doin' it in the trenches.~";
+        'cell':
+          if (self has scenery)
+            "~It's a stone cell with a window and a locked door, a bunk and a sink. ~";
+          if (location == room01 or room04 or room06)
+            "Scotty looks around the room and says, ~Nae exactly the Taj Mahal, is it?~";
+          "~I dinnae wanna go back there if I ken help it.~";
+        'curly':
+          "~Curly got shot after Bluey stepped on the land mine. I saw him go down and haven't seen him since. If he was only wounded, then the Turks would've captured him, but I haven't seen him in the hospital or the prison.~";
+        'escape':
+          "~Now, you're talkin'. Let's get out of here.~";
+        'guard', 'guards':
+          "~There be two guards named Mustafa and Ahmet.~";
+        'highland', 'dancing':
+          "~I cannae dance for peanuts, wounded leg or nae wounded leg.~";
+        'him', 'himself', 'scotty':
+          "~I got shot in the leg. Fortunately, it's only a flesh wound and the Turks patched it up pretty good. I won't be doin' any highland dancin' for the next couple of weeks, though.~";
+        'inscription':
+          if (mirror in nothing)
+            "Scotty asks, ~What inscription?~ Have you told Scotty about it?";
+          if (inscription hasnt general)
+            "Scotty says, ~I need to see it.~";
+          else
+            "~I ken only tell you what I saw. I think it means 'tunnel under kitchen'.~";
+        'key', 'keys', 'ring':
+          if (self has scenery)
+            "~The guard has a ring of keys. If we could get those, we could get out of here.~";
+          if (keys in self)
+            "Scotty holds up the keys. ~The guard left 'em on a hook outside me cell.~";
+          else
+            "~They're the keys the guard left outside me cell.~";
+        'lance', 'corporal', 'hamish', 'mcintyre':
+          "~There's nae need to be so formal lootenant. Ye can call me Scotty when the big brass be nae aboot.~";
+        'me', 'myself', 'self', 'lieutenant', 'lachlan', 'o^donnell':
+          "~Cannae ye remember who ye be? That blow on the head must've knocked the sense out of ye.~";
+        'mustafa':
+          "~Mustafa is the guard that brings the food around. He seems to be quite a friendly chappie and speaks a wee bit of English, but he cannae understand me very well. I cannae understand why.~";
+        'pipe', 'pipes':
+          "~The pipes in your cell and my cell seem to be joined together. That's why I was able to communicate with ye.~";
+        'prison':
+          "~Ahmet dinnae know much aboot it, except that it's very old and the main building is a hospital. Mustafa told me that it ain't a proper prison. It's just got a few cells for holding wounded prisoners before they're sent to Constantinople.~";
+        'shorty':
+          "~I dunno what happened to Shorty. He might've got shot or he might've made it back to the trenches, but I fear the worst, poor laddie. He was due to get married when he got home.~";
+        'sink':
+          "~The sink dannae have a plug. The Turks probably dannae want us goin' for a swim to cool off.~";
+        'turk', 'turks', 'turkish':
+          "~The Turks aren't too bad, really. They're just soldiers, like us, and defending their homeland. I just wish they'd pack their bags and go home.~";
+        default:
+          "~I dinnae know nothin' aboot that lootenant. That's why I'm just a lance corporal.~";
+      }
+    Attack, ThrowAt:
+      if (self has scenery)
+        "It's a bit hard to attack him when you can't see him.";
+      else
+        "Hey, Scotty's on your side.";
+    Give:
+      if (self has scenery)
+        <<Insert noun vent>>;
+      "Scotty says, ~You hang onto ", (ItOrThem)noun, " lootenant. I'm havin' enough trouble with me buggered leg without havin' to lug stuff around with me.~";
+    Kiss:
+      if (self has scenery)
+        "It's a bit hard to kiss him when you can't see him.";
+      else
+        "~Oi, back off lootenant. Do I look like your missus?~";
+    Salute:
+      if (self has scenery)
+        "Save it for later. Scotty can't see you.";
+      else
+        "Scotty returns your salute. ~Sir.~";
+    Show:
+      if (noun == inscription)
+      {
+        if (mirror in player)
+          <<Reflect inscription mirror>>;
+        else
+          "Scotty says, ~I cannae see it.~";
+      }
+      if (self has scenery)
+        "It's a bit hard to show Scotty anything when he's in the other cell.";
+      "Scotty says, ~I'm not really interested in anythin' at the moment, unless it's a fine bottle of Scottish whisky.~";
+    Talk:
+      "~I'm glad you're still alive lootenant. We were following you when Bluey stepped on a land mine, poor bugger, then everything turned to shit. Curly got shot and I dinnae know what happened to Shorty.~";
+    Tell:
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'inscription':
+          if (inscription has general)
+            "~I already told you lootenant. It probably means 'tunnel under kitchen'.~";
+          if (TestScope(mirror))
+            "Scotty says, ~Reflect the inscription in the mirror.~";
+          give inscription general;
+          move mirror to location;
+          "You try to describe the inscription to Scotty. ~I cannae understand. I need to see it. Can you reflect it in your shaving mirror?~ You look around the cell and tell Scotty that you don't have a shaving mirror. Scotty says, ~Just a sec. Here, use mine.~ He pushes a shaving mirror through the air vent.";
+      }
+    Thank:
+      "Scotty says, ~You're welcome.~";
+    WakeOther:
+      if (self has scenery)
+        "You can't see him, but judging by the noise he's making, he's well and truly awake.";
+      else
+        "He's well and truly awake.";
+  ],
+  before
+  [;
+    AskFor:
+      if (second in scotty && scotty hasnt scenery)
+      {
+        move second to player;
+        update_moved = true;
+        "Scotty says, ~Here you are lootenant.~";
+      }
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'mirror', 'shaving':
+          if (mirror notin scotty)
+            "Scotty says, ~I already gave it to ye.~";
+      }
+    BeamMeUp:
+      "~I cannae do that lootenant, as I dinnae know what you're talkin' aboot~";
+  ],
+  !The parser converts ASK CREATURE FOR NOUN into CREATURE, GIVE NOUN TO ME.
+  !This is a hack to convert it back again.
+  orders
+  [;
+    Give:
+      <<AskFor self noun>>;
+  ],
+has animate proper scenery transparent;
+
+!----------------------------------------
+! Ring of keys
+!----------------------------------------
+Object keys "ring of keys" scotty
+with
+  name 'large' 'ring' 'of' 'dozen' 'keys',
+  description "It's a large ring with a dozen or so keys on it. All the keys look much the same.",
+has;
+
+!----------------------------------------
+! Tin plate
+!----------------------------------------
+Object plate "tin plate"
+with
+  name 'tin' 'plate',
+  description
+  [;
+    print "It's a tin plate which is turned up at the sides so that the food doesn't fall off. ";
+    <<Search self>>;
+  ],
+has supporter;
+
+!----------------------------------------
+! Food
+!----------------------------------------
+Object food "food" plate
+with
+  article "some",
+  name 'food' 'meal',
+  description "The food consists of a bread roll, a lump of butter, some olives and a chunk of processed meat. You should eat it, as you'll need the energy if you expect to get out of here.",
+  after
+  [;
+    Eat:
+      "You gobble down all the food, even the olives that you don't like.";
+  ],
+  add_to_scope bread butter olives meat,
+has edible;
+
+!----------------------------------------
+! Bread
+!----------------------------------------
+Object bread "bread roll"
+with
+  name 'small' 'bread' 'roll',
+  description "It's a small bread roll, which is far more palatable than the ANZAC biscuits that you're used to or the peksimet that the Turks eat.",
+  before
+  [;
+    Eat:
+      <<Eat food>>;
+  ],
+has edible;
+
+!----------------------------------------
+! Butter
+!----------------------------------------
+Object butter "butter"
+with
+  article "a lump of",
+  name 'lump' 'of' 'butter',
+  description "It's a lump of butter that's quickly melting in the heat.",
+  before
+  [;
+    Eat:
+      <<Eat food>>;
+  ],
+has edible;
+
+!----------------------------------------
+! Olives
+!----------------------------------------
+Object olives "olives"
+with
+  name 'olives',
+  description "Ooh, yuck. You don't like olives.",
+  before
+  [;
+    Eat:
+      <<Eat food>>;
+  ],
+has edible pluralname;
+
+!----------------------------------------
+! Processed meat
+!----------------------------------------
+Object meat "processed meat"
+with
+  article "some",
+  name 'processed' 'meat',
+  description "You have no idea what sort of meat it is, but it looks better than the bully beef that you're used to.",
+  before
+  [;
+    Eat:
+      <<Eat food>>;
+  ],
+has edible;
+
+!----------------------------------------
+! Knife
+!----------------------------------------
+Object knife "bread knife" plate
+with
+  name 'bread' 'knife',
+  description "It's a bread knife with a blunt rounded end. They probably don't trust prisoners with pointy or sharp-bladed knives, as these could be used as a weapon against the guards.",
+has;
+
+!----------------------------------------
+! Guard
+!----------------------------------------
+Object guard "guard"
+with
+  parse_name
+  [ nw i;
+    nw = NextWord();
+    while (nw == 'guard' || (nw == 'mustafa' && self has proper))
+    {
+      i++;
+      nw = NextWord();
+    }
+    return i;
+  ],
+  short_name
+  [;
+    if (self has proper)
+    {
+      print "Mustafa";
+      rtrue;
+    }
+    rfalse;
+  ],
+  description "He's standing outside the door. He's a big man with black hair, a thick black moustache and tanned skin. He wears the uniform of the Ottoman Army, but he looks a little overweight, so he may not be one of the frontline troops.",
+  life
+  [;
+    Ask:
+      if (self.time_left > 7)
+        self.delay = 2;
+      wn = consult_from;
+      switch (NextWord())
+      {
+        'ahmet':
+          "~Ahmet is other guard. He come around in afternoon to get plate and empty bucket, yes? He no speak English, though.~";
+        'ally', 'allies':
+          "~We allies with Germany.~ He turns and spits on the ground. You presume he doesn't like Germany.";
+        'anzac':
+          "~ANZAC is Aussies and Kiwis. Best thing about them is ANZAC biscuits. Make good bricks for building houses, yes?~";
+        'aussie', 'aussies', 'australian':
+          "~You Aussies very strange. You add 'ie' on end of everything, yes? Aussie, mossie, cossie, pressie, Turkie.~ He pauses for a moment. ~Actually, that last one make sense.~";
+        'cell', 'room':
+          "~This first class room, yes? Come with fine bed, hot and cold running water, hot in daytime, cold in nighttime.~ He laughs at that. ~Lice come for free.~";
+        'constantinople':
+          "~Constantinople is big city. Very crowded, yes? We have POW camp there. That's where you go when your wounds heal.~ It sounds like you'd better escape before they send you to Constantinople.";
+        'cricket':
+          "~You play cricket? It funny game. One team is in and one team is out. The team that is out sends two men in and the team that is in tries to get them out. When man gets out, another man goes in. When all men are out, except the last one, they swap over. The team that was in goes out and the team that was out goes in. So the last man that was in, goes out, even though he was still in.~";
+        'doctor', 'doctors':
+          "~Turkish doctors very good, yes? They patch you up good. They patch your friend up, too.~";
+        'empire', 'motherland', 'ottoman', 'turkey':
+          "~Ottoman Empire is my motherland. It is very, very old, yes? Even older than my grandmother.~";
+        'food', 'meal', 'bread', 'butter', 'olives', 'meat':
+          if (plate in nothing)
+            "~You stop talking and stand away from door and I give you food.~";
+          if (food in nothing)
+            "~You eat it already. Food good, yes? Ahmet come later to get your plate.~";
+          else
+            "~You eat food. Is good, yes? Make you big and strong.~";
+        'friend', 'inmate', 'neighbour', 'neighbor':
+          "~We have other Aussie in next cell, though he talk funny, so maybe not Aussie.~ That sounds promising. One of the others must have survived.";
+        'front', 'frontline', 'line':
+          "~Front line that way, yes?~ He points towards the south window. ~But you no see it any more. You go to Constantinople.~";
+        'german', 'germans', 'germany':
+          "The guard just gives you a dirty look, as though you've said something taboo.";
+        'grandmother':
+          "~She is very, very old, but will probably outlive me if this war not finish.~";
+        'him', 'himself':
+          "~I got blown up by one of your Aussie grenades, yes? So no longer serve on front line. Now help in hospital.~";
+        'hospital':
+          "~Hospital nearby, yes?~ He points down the corridor. ~It very busy nowadays. You Aussies and Kiwis keep us busy. But doctors very good. Lots of experience, yes?~";
+        'hotel', 'prison':
+          "~You lucky, yes? This finest hotel in whole of Ottoman Empire.~";
+        'istanbul':
+          "He looks puzzled. ~I think you mean Constantinople.~";
+        'kiwi', 'kiwis':
+          "~I know kiwi is from New Zealand. It is fluffy little bird that can't fly, but why does big grown man call himself Kiwi? Maybe because he can't fly, yes?~";
+        'me', 'myself', 'self':
+          "~You prisoner of Ottoman Empire. You behave, we treat you well, yes?~";
+        'mustafa':
+          if (self hasnt proper)
+            "~How you know my name? Did I tell you? Maybe Ahmet tell you, yes?";
+          else
+            "~Yes, that my name. You remember good.~";
+        'name':
+          give self proper;
+          "~My name is Mustafa.~";
+        'new', 'zealand':
+          "~New Zealand long way away, same as Australia. Why you ANZACs sail half way around world to attack Ottoman Empire? We have no quarrel with you.~";
+        'turk', 'turks', 'turkish':
+          "~We are Turks, yes, but we part of Ottoman Empire.~";
+        'war':
+          "~We not start this war. It was silly Germans, yes? We get dragged into it because we allies with Germany.~";
+        default:
+          "~Sorry, my English not so good. You ask about something else, yes?~";
+      }
+    Attack:
+      "You know better than to attack your captors. Apart from which, he's on the other side of the bars.";
+    Give:
+      "~You keep, yes? Me no take bribe.~";
+    Show:
+      "~Show me something interesting, ", (name)noun, " not interesting.~";
+    Talk:
+      if (self.time_left > 7)
+        self.delay = 2;
+      print "~Ah, you like to talk, yes? My English not so good, but maybe you ask me about something.~";
+      give self general;
+      if (self hasnt proper)
+        print " Maybe you could ASK GUARD ABOUT NAME as an ice breaker.";
+      "";
+  ],
+  orders
+  [;
+    NotUnderstood:
+      "~Sorry, my English not very good. I not understand.~";
+    default:
+    "~You not my boss. Do it yourself.~";
+  ],
+  daemon
+  [;
+    if (self.delay > 0)
+      self.delay--;
+    if (self.delay == 0)
+    {
+      switch (self.time_left++)
+      {
+        1:"^You hear a cough in the distance, followed by heavy boots walking down the corridor.";
+        2:"^You hear the jangling of keys and the squeaking of a door opening.";
+        3:"^You hear the mumbling of voices further down the corridor, but you can't make out what they're saying.";
+        4:"^You hear the clang of the door closing.";
+        5:move guard to location;
+          "^A guard arrives outside your door and peers in. ~Ah, ze Aussie is awake. You have good sleep, yes? Ze doctor fix you up good.~";
+        6:move plate to your_shelf;
+          "^The guard makes sure you're a safe distance from the door and unlocks it. He steps inside just long enough to put a meal on the shelf inside the door, then steps back outside and locks the door behind him.^^~We make you big and strong, yes? Eat food so you strong when go to Constantinople. Must be strong for firing squad, yes?~ He bellows with laughter. Is he serious? Are they going to shoot you? Surely that's not permitted by the Hague Convention? Or the Geneva Convention? Or some bloody convention?";
+        7:"^The guard must have seen you go white and bellows again. ~Ha, ha, ha. Me joke, yes? We Turks not so cruel. We not kill prisoners. Rather play cricket, yes?~";
+        8:self.delay = 2;
+          if (self hasnt general)
+            "^The guard seems friendly enough. Maybe you can talk to him.";
+        9:remove self;
+          print "^~";
+          if (TestScope(food))
+            print "You eat now. ";
+          "Ahmet come back later to get plate and empty bucket.~ The guard walks away.";
+        10:"^You hear the jangle of keys followed by the guard walking down the corridor.";
+        11:StopDaemon(self);
+           "^All is quiet. It sounds like the guard has gone.";
+      }
+    }
+  ],
+  delay 0,
+  time_left 0,
+has animate;
+
+!========================================
+! Room 2: Corridor Outside Your Cell
+!========================================
+Object room02 "Corridor Outside Your Cell"
+with
+  description
+  [;
+    "You're at the west end of", (string)CORRIDOR_START_DESCRIPTION, "yours being the first one.", (string)CORRIDOR_END_DESCRIPTION;
+  ],
+  s_to your_cell_door,
+  e_to room03,
+has light;
+
+!----------------------------------------
+! Corridor (floating object)
+!----------------------------------------
+Object "corridor"
+with
+  name 'stone' 'corridor',
+  description "The corridor runs from east to west and is lit by the sunlight from the cells and the entrance at the eastern end.",
+  found_in room02 room03 room05,
+has scenery;
+
+!----------------------------------------
+! Stone cell (floating object)
+!----------------------------------------
+Object "cell"
+with
+  name 'cell',
+  description "The cell is beyond the cell door to the south.",
+  before
+  [;
+    Enter:
+      <<Go FAKE_S_OBJ>>;
+  ],
+  found_in room02 room03 room05,
+has scenery;
+
+!========================================
+! Room 3: Corridor Outside Scotty's Cell
+!========================================
+Object room03 "Corridor Outside Scotty's Cell"
+with
+  description
+  [;
+    "You're midway along", (string)CORRIDOR_START_DESCRIPTION, "Scotty's cell immediately to the south.", (string)CORRIDOR_END_DESCRIPTION;
+  ],
+  s_to scottys_cell_door,
+  e_to room05,
+  w_to room02,
+has light;
+
+!----------------------------------------
+! Scotty's cell door (floating object)
+!----------------------------------------
+Object scottys_cell_door "cell door"
+class CellDoorClass
+with
+  door_dir
+  [;
+    if (self in room03)
+      return s_to;
+    else
+      return n_to;
+  ],
+  door_to
+  [;
+    if (self in room03)
+      return room04;
+    else
+      return room03;
+  ],
+  before
+  [;
+    Lock:
+      if (self in room04)
+        print_ret (string)CANT_LOCK_FROM_THIS_SIDE;
+  ],
+  found_in room03 room04,
+has door lockable open openable scenery;
+
+!----------------------------------------
+! Hook
+!----------------------------------------
+Object "hook" room03
+with
+  name 'metal' 'hook',
+  description
+  [;
+    print "It's a metal hook embedded in the wall. ";
+    <<Search self>>;
+  ],
+  before
+  [;
+    Receive:
+      if (noun ~= keys)
+      {
+        move noun to location;
+        print_ret (The)noun, " won't stay on the hook and falls to the floor.";
+      }
+  ],
+has static supporter;
+
+!========================================
+! Room 4: Scotty's Cell
+!========================================
+Object room04 "Scotty's Cell"
+with
+  description
+  [;
+    print_ret "You're in", (string)CELL_START_DESCRIPTION, "west wall and a sink in the northwest", (string)CELL_END_DESCRIPTION;
+  ],
+  n_to scottys_cell_door,
+has light;
+
+!----------------------------------------
+! Scotty's bunk
+!----------------------------------------
+Object scotty_bunk "Scotty's bunk" room04
+class BunkClass
+with
+  before
+  [;
+    LookUnder:
+      if (player in self)
+        print_ret (string)CANT_LOOK_UNDER_BUNK_WHILE_ON_IT;
+      "You see nothing but an air vent in the shadow of the bunk.";
+  ],
+has proper scenery;
+
+!----------------------------------------
+! Scotty's pillow
+!----------------------------------------
+Object "pillow" scotty_bunk
+class PillowClass;
+
+!----------------------------------------
+! Scotty's blanket
+!----------------------------------------
+Object "blanket" scotty_bunk
+class BlanketClass;
+
+!----------------------------------------
+! Scotty's shelf
+!----------------------------------------
+Object scotty_shelf "shelf" room04
+class ShelfClass;
+
+!----------------------------------------
+! Scotty's sink
+!----------------------------------------
+Object scotty_sink "sink" scotty_shelf
+class SinkClass;
+
+!----------------------------------------
+! Scotty's tap
+!----------------------------------------
+Object "tap" scotty_shelf
+class TapClass;
+
+!----------------------------------------
+! Scotty's plug hole
+!----------------------------------------
+Object "plug hole" scotty_sink
+class PlugHoleClass;
+
+!----------------------------------------
+! Scotty's pipe
+!----------------------------------------
+Object "pipe" room04
+class PipeClass;
+
+!----------------------------------------
+! Shaving mirror
+!----------------------------------------
+Object mirror "shaving mirror"
+with
+  name 'small' 'shaving' 'mirror',
+  description "It's a small shaving mirror that's pretty useless in a prison cell, as you have no shaving gear. When you look into the mirror, you see the reflection of a bedraggled lieutenant with a bandaged head.",
+  before
+  [;
+    Attack:
+      "Don't break the mirror, as it may come in handy.";
+  ],
+has;
+
+!========================================
+! Room 5: Corridor Outside Empty Cell
+!========================================
+Object room05 "Corridor Outside Empty Cell"
+with
+  description
+  [;
+    "You're near the east end of", (string)CORRIDOR_START_DESCRIPTION, "an empty cell through the barred door immediately to the south and a doorway opposite it to the north. The corridor continues to the west, but the daylight coming from the east looks very appealing.";
+  ],
+  n_to room07,
+  s_to empty_cell_door,
+  e_to "Scotty pulls you back. ~The courtyard is out there. Someone will see you.~",
+  w_to room03,
+  before
+  [;
+    Hint:
+      if (room06 hasnt visited)
+      {
+        if (empty_cell_door has locked)
+        {
+          if (keys in Scotty)
+            "Scotty still has the keys, so ask him for them.";
+          if (~~TestScope(keys))
+            "Where did you leave the keys?";
+          "Unlock the door.";
+        }
+        if (empty_cell_door hasnt open)
+          "Open the door.";
+        "Enter the cell.";
+      }
+      if (room07 hasnt visited)
+        "You haven't been north yet.";
+  ],
+has light;
+
+!----------------------------------------
+! Empty cell door (floating object)
+!----------------------------------------
+Object empty_cell_door "cell door"
+class CellDoorClass
+with
+  door_dir
+  [;
+    if (self in room05)
+      return s_to;
+    else
+      return n_to;
+  ],
+  door_to
+  [;
+    if (self in room05)
+      return room06;
+    else
+      return room05;
+  ],
+  before
+  [;
+    Lock:
+      if (self in room06)
+        print_ret (string)CANT_LOCK_FROM_THIS_SIDE;
+  ],
+  found_in room05 room06,
+has door lockable locked openable scenery;
+
+!----------------------------------------
+! Courtyard (floating object)
+!----------------------------------------
+Object "courtyard"
+with
+  name 'courtyard' 'court' 'exercise' 'yard' 'daylight' 'sunlight' 'sun' 'light',
+  description
+  [;
+    if (self in room05)
+      print "You carefully stick your head out into the daylight to examine the courtyard. ";
+    "It looks like an exercise yard, as it has high stone walls all around. The stone walls on the north and south side have barbed wire at the top. The far side of the yard (the eastern side) is obstructed by a stone building, so there's no way to escape via the courtyard.";
+  ],
+  found_in room05 room07 room11,
+has scenery;
+
+!----------------------------------------
+! Stone walls (floating object)
+!----------------------------------------
+Object "stone walls"
+with
+  name 'high' 'stone' 'walls' 'barbed' 'wire',
+  description "There are high stone walls on both sides of the coutyard (north and south) topped by barbed wire. There's no way to get over them in the daytime without being seen. You would also need a very tall ladder and some wire cutters, which you don't have.",
+  found_in room05 room11,
+has pluralname scenery;
+
+!----------------------------------------
+! Stone building (floating object)
+!----------------------------------------
+Object "stone building"
+with
+  name 'stone' 'building' 'barracks' 'hospital',
+  description "It looks like a barracks of some sort in a stone building. Scotty sees you looking at it and suggests it may be a hospital.",
+  found_in room05 room07 room11,
+has scenery;
+
+!========================================
+! Room 6: Empty Cell
+!========================================
+Object room06 "Empty Cell"
+with
+  description
+  [;
+    print_ret "You're in", (string)CELL_START_DESCRIPTION, "east wall and a sink in the northeast", (string)CELL_END_DESCRIPTION;
+  ],
+  n_to empty_cell_door,
+  before
+  [;
+    Hint:
+      if (candle hasnt moved)
+        "Get the candle.";
+  ],
+has light;
+
+!----------------------------------------
+! Empty cell's bunk
+!----------------------------------------
+Object empty_bunk "bunk" room06
+class BunkClass
+with
+  before
+  [;
+    LookUnder:
+      if (player in self)
+        print_ret (string)CANT_LOOK_UNDER_BUNK_WHILE_ON_IT;
+      "You see nothing of interest in the shadow of the bunk.";
+  ],
+has enterable static supporter;
+
+!----------------------------------------
+! Empty cell's pillow
+!----------------------------------------
+Object empty_pillow "pillow" empty_bunk
+class PillowClass;
+
+!----------------------------------------
+! Empty cell's blanket
+!----------------------------------------
+Object empty_blanket "blanket" empty_bunk
+class BlanketClass;
+
+!----------------------------------------
+! Empty cell's shelf
+!----------------------------------------
+Object empty_shelf "shelf" room06
+class ShelfClass;
+
+!----------------------------------------
+! Empty cell's sink
+!----------------------------------------
+Object empty_sink "sink" empty_shelf
+class SinkClass;
+
+!----------------------------------------
+! Empty cell's tap
+!----------------------------------------
+Object "tap" empty_shelf
+class TapClass;
+
+!----------------------------------------
+! Empty cell's plug hole
+!----------------------------------------
+Object "plug hole" empty_sink
+class PlugHoleClass;
+
+!----------------------------------------
+! Empty cell's pipe
+!----------------------------------------
+Object "pipe" room06
+class PipeClass;
+
+!----------------------------------------
+! Candle
+!----------------------------------------
+Object candle "wax candle" empty_shelf
+with
+  name 'wax' 'candle',
+  article
+  [;
+    if (self has light)
+      print "a";
+    else
+      print "an";
+  ],
+  short_name
+  [;
+    if (self has light)
+      print "lit ";
+    else
+      print "unlit ";
+    rfalse;
+  ],
+  description
+  [;
+    print_ret "It's ", (a)self, ".";
+  ],
+  before
+  [;
+    Burn:
+      if (self has light)
+        "It's already lit.";
+      if (second == nothing && matches in player)
+      {
+        print "(with the matches)^";
+        second = matches;
+      }
+      if (second == nothing)
+        "You don't have anything to light it with.";
+      if (second ~= matches)
+        "You can't light the candle with ", (ThatOrThose)second, ".";
+      give self light;
+      "You light the candle and it gives off a flickering flame.";
+    Extinguish:
+      if (self hasnt light)
+        "It's not lit.";
+      give self ~light;
+      "You blow out the candle.";
+  ],
+has;
+
+!========================================
+! Room 7: Kitchen
+!========================================
+Object room07 "Kitchen"
+with
+  description "The kitchen is made entirely from stone walls with arched beams supporting the roof and a flagstone floor. The room is illuminated by a window in the east wall. There's also a fireplace in the west wall. The exit is to the south.",
+  s_to room05,
+  d_to
+  [;
+    if (opening in self)
+      return room08;
+  ],
+  before
+  [;
+    Hint:
+      if (flagstone has scenery)
+      {
+        print "Do you remember what the inscription said? ";
+        if (floor hasnt general)
+          "Examine the floor.";
+        else
+          "Lift or raise the loose flagstone.";
+      }
+      if (matches hasnt moved)
+        "Don't forget the matches.";
+      if (room08 hasnt visited)
+        "Go down, but take a light source with you.";
+  ],
+has light;
+
+!----------------------------------------
+! Kitchen
+!----------------------------------------
+Object "kitchen" room07
+with
+  name 'kitchen',
+  description "It doesn't look like it's used any more, as there is no sign of food or pots and pans and other cooking implements. It probably dates from the time when the kitchen was separated from the main buildings to avoid fire in the main building.",
+has scenery;
+
+!----------------------------------------
+! Stone walls
+!----------------------------------------
+Object "stone walls" room07
+with
+  name 'stone' 'walls',
+  description "They hold the arched beams up.",
+has pluralname scenery;
+
+!----------------------------------------
+! Arched beams
+!----------------------------------------
+Object "arched beams" room07
+with
+  name 'arched' 'beams',
+  description "The hold the roof up.",
+has pluralname scenery;
+
+!----------------------------------------
+! Roof
+!----------------------------------------
+Object "roof" room07
+with
+  name 'roof',
+  description "It stops the rain getting in, not that they have much rain in this God-forsaken country.",
+has scenery;
+
+!----------------------------------------
+! Window
+!----------------------------------------
+Object "window" room07
+with
+  name 'window' 'east' 'wall',
+  description "The window in the east wall looks out over the courtyard.",
+has scenery;
+
+!----------------------------------------
+! Flagstone floor
+!----------------------------------------
+Object floor "flagstone floor" room07
+with
+  parse_name
+  [ nw i flag;
+    nw = NextWord();
+    !NOTE: 'flagstones' (10 char) is same as 'flagstone' (9 char)
+    while (nw == 'flagstone' or 'floor')
+    {
+      i++;
+      if (nw == 'flagstone')
+        flag++;
+      nw = NextWord();
+    }
+    if (i == flag)
+      return 0;
+    return i;
+  ],
+  description
+  [;
+    print "It's very dusty. You notice that one of the flagstones ";
+    give self general;
+    if (flagstone has scenery)
+      "looks loose.";
+    else
+      "has been", (string)MOVED_ASIDE_TO_REVEAL_OPENING;
+  ],
+has scenery;
+
+!----------------------------------------
+! Loose flagstone
+!----------------------------------------
+Object flagstone "loose flagstone" room07
+with
+  name 'loose' 'flagstone',
+  description
+  [;
+    if (self has scenery)
+      "It looks loose.";
+    else
+      "It's been raised and", (string)MOVED_ASIDE_TO_REVEAL_OPENING;
+  ],
+  before
+  [;
+    Lift:
+      if (self hasnt scenery)
+        "You've already lifted it out of the floor.";
+      give self ~scenery static;
+      give opening ~absent;
+      MoveFloatingObjects();
+      "Scotty sees what you're up to and gives you a hand. The two of you lift the loose flagstone out of the floor and push it to one side. In doing so, you reveal an opening in the floor. Judging by the smell, it leads down to the sewer. Scotty says, ~Phew! Do we have to go down there?~";
+    Take:
+      if (self has scenery)
+        "You'd have to lift it out of the floor, first.";
+      else
+        "It's too heavy. It took two of you just to lift it out of the floor.";
+  ],
+has scenery;
+
+!----------------------------------------
+! Opening in floor (floating object)
+!----------------------------------------
+Object opening "opening"
+with
+ article "an",
+  name 'opening',
+  description
+  [;
+    print "The opening leads ";
+    if (self in room07)
+      "down to the sewer. This must be what the inscription under your bunk was referring to.";
+    else
+      "up to the kitchen.";
+  ],
+  before
+  [;
+    Enter:
+      if (self in room07)
+        <<Go FAKE_D_OBJ>>;
+      else
+        <<Go FAKE_U_OBJ>>;
+  ],
+  found_in room07 room08,
+has absent static;
+
+!----------------------------------------
+! Fireplace
+!----------------------------------------
+Object "fireplace" room07
+with
+  name 'fireplace' 'west' 'wall',
+  description "There is no sign of any wood, coals or ashes, so it clearly hasn't been used for a long time.",
+has scenery;
+
+!----------------------------------------
+! Wooden table
+!----------------------------------------
+Object table "wooden table" room07
+with
+  name 'wooden' 'table',
+  description
+  [;
+    print "It's a sturdy wooden table that was probably used for preparing meals in the past. ";
+    <<Search self>>;
+  ],
+has static supporter;
+
+!----------------------------------------
+! Box of matches
+!----------------------------------------
+Object matches "matches" table
+with
+  article "a box of",
+  name 'box' 'of' 'turkish' 'match' 'matches',
+  description "It's a box of Turkish matches.",
+  before
+  [;
+    Burn:
+      "There's no need to light a match first. Just tell me what you want to light and I'll get a match and light it for you.";
+  ],
+has pluralname;
+
+!========================================
+! Room 8: Dark Tunnel
+!========================================
+Object room08 "Dark Tunnel"
+with
+  description
+  [;
+    print_ret (string)TUNNEL_DESCRIPTION, (string)GOES_EAST_TO_WEST, " A dim light comes from the kitchen overhead.";
+  ],
+  e_to room09,
+  w_to room12,
+  u_to room07,
+  before
+  [;
+    Hint:
+      if (location == thedark)
+        "Come back when you have a light source.";
+      if (room09 hasnt visited)
+        "You haven't been east yet.";
+      if (room12 hasnt visited)
+        print_ret (string)HAVENT_BEEN_WEST_YET;
+  ],
+has;
+
+!----------------------------------------
+! Dark tunnel (floating object)
+!----------------------------------------
+Object tunnel "tunnel"
+with
+  name 'dark' 'circular' 'tunnel' 'sewer',
+  description "You need to get out of here and the sooner, the better.",
+  react_before
+  [;
+    Listen:
+      "You can hear a trickle of water in the bottom of the tunnel.";
+    Smell:
+      "It stinks down here. The sooner you can get out, the better.";
+  ],
+  found_in room08 room09 room12 room13,
+has scenery;
+
+!----------------------------------------
+! Slimy bricks (floating object)
+!----------------------------------------
+Object "slimy bricks"
+with
+  name 'slimy' 'bricks',
+  description "They're slippery, slimy and smelly.",
+  before
+  [;
+    Touch:
+      <<Examine self>>;
+  ],
+  found_in room08 room09 room12 room13,
+has pluralname scenery;
+
+!----------------------------------------
+! Trickle of water (floating object)
+!----------------------------------------
+Object "water"
+with
+  name 'trickle' 'of' 'water' 'sewage',
+  description "You can't see it clearly in the darkness of the tunnel, but the smell gives it away as sewage.",
+  found_in room08 room09 room12 room13,
+has scenery;
+
+!========================================
+! Room 9: Dark Tunnel
+!========================================
+Object room09 "Dark Tunnel"
+with
+  description
+  [;
+    print_ret (string)TUNNEL_DESCRIPTION, "The tunnel starts here, then goes west on a gentle downward slope. A metal ladder leads to a grate overhead.";
+  ],
+  w_to room08,
+  u_to room10,
+  before
+  [;
+    Hint:
+      if (room10 hasnt visited)
+        "Climb the ladder.";
+  ],
+has;
+
+!----------------------------------------
+! Ladder (floating object)
+!----------------------------------------
+Object "ladder"
+with
+  name 'metal' 'ladder',
+  description
+  [;
+    print "It's a rusty old ladder that must have been here for a hundred years. It goes ";
+    if (self in room09)
+      "up to the daylight above.";
+    else
+      "down to the sewer below.";
+  ],
+  before
+  [;
+    Climb:
+      if (self in room09)
+        <<Go FAKE_U_OBJ>>;
+      else
+        <<Go FAKE_D_OBJ>>;
+  ],
+  found_in room09 room10,
+has scenery;
+
+!========================================
+! Room 10: Top of Ladder
+!========================================
+Object room10 "Top of Ladder"
+with
+  description
+  [;
+    print "You're at the top of a metal ladder that leads down into the sewer. There's a manhole above you ";
+    if (grate hasnt open)
+      "that's blocked by a circular metal grate.";
+    else
+      "and the", (string)METAL_GRATE_PUSHED_ASIDE;
+  ],
+  u_to grate,
+  d_to room09,
+  before
+  [;
+    Hint:
+      if (room11 hasnt visited)
+      {
+        if (grate hasnt open)
+          "Push the grate.";
+        else
+          "Go up.";
+      }
+  ],
+has light;
+
+!----------------------------------------
+! Manhole (floating object)
+!----------------------------------------
+Object "manhole"
+with
+  name 'manhole' 'hole',
+  description
+  [;
+    print "It's a circular manhole that provides access to the sewer. ";
+    if (grate hasnt open)
+      "It's blocked by a metal grate.";
+    else
+      "The", (string)METAL_GRATE_PUSHED_ASIDE;
+  ],
+  before
+  [;
+    Enter:
+      if (self in room11)
+        <<Go FAKE_D_OBJ>>;
+    Exit:
+      if (self in room10)
+        <<Go FAKE_U_OBJ>>;
+  ],
+  found_in room10 room11,
+has scenery;
+
+!----------------------------------------
+! Metal grate
+!----------------------------------------
+Object grate "metal grate"
+with
+  name 'circular' 'metal' 'heavy' 'cast' 'iron' 'grate' 'cover',
+  description
+  [;
+    print "It's a heavy cast iron grate ";
+    if (self has open)
+      "that's been pushed to one side so that you can enter and exit the manhole.";
+    else
+      "that seals the manhole.";
+  ],
+  door_dir
+  [;
+    if (self in room10)
+      return u_to;
+    else
+      return d_to;
+  ],
+  door_to
+  [;
+    if (self in room10)
+      return room11;
+    else
+      return room10;
+  ],
+  before
+  [;
+    Close:
+      if (self hasnt open)
+        "It's already closed.";
+      print (string)ITS_PRETTY_HEAVY_TRY;
+      if (self in room10)
+        "pulling it.";
+      else
+        "pushing it.";
+    Open:
+      if (self has open)
+        "It's already open.";
+      print (string)ITS_PRETTY_HEAVY_TRY;
+      if (self in room10)
+        "pushing it.";
+      else
+        "pulling it.";
+    Pull:
+      if (self in room10)
+      {
+        if (self hasnt open)
+          "It's already closed.";
+        give self ~open;
+        print_ret (string)PRETTY_HEAVY_BUT_MANAGE_TO, "pull", (string)GRATE_UNTIL_SEATED_IN_MANHOLE;
+      }
+      if (self has open)
+        "It's already open";
+      give self open;
+      print_ret (string)PRETTY_HEAVY_BUT_MANAGE_TO, "pull", (string)GRATE_OUT_OF_MANHOLE;
+    Push:
+      if (self in room10)
+      {
+        if (self has open)
+          "It's already open.";
+        give self open;
+        print_ret (string)PRETTY_HEAVY_BUT_MANAGE_TO, "push", (string)GRATE_OUT_OF_MANHOLE;
+      }
+      if (self hasnt open)
+        "It's already closed.";
+      give self ~open;
+      print_ret (string)PRETTY_HEAVY_BUT_MANAGE_TO, "push", (string)GRATE_UNTIL_SEATED_IN_MANHOLE, " That was pretty silly. Now you're trapped in the courtyard.";
+  ],
+  found_in room10 room11,
+has door scenery;
+
+!========================================
+! Room 11: Courtyard
+!========================================
+Object room11 "Courtyard"
+with
+  description "You're in a courtyard surrounded by stone walls. There are stone walls topped by barbed wire to the north and south, the prison to the west and a stone building to the east. If you hang around here for very long, you're sure to be spotted. Your only escape is back down the manhole.",
+  d_to grate,
+  u_to MSG_GO_CANT_GO,
+  cant_go "Are you crazy? The guards will surely see you.",
+  before
+  [;
+    Hint:
+      if (hook hasnt moved)
+        "Get the hook.";
+  ],
+has light;
+
+!----------------------------------------
+! Prison
+!----------------------------------------
+Object "prison" room11
+with
+  name 'wall' 'of' 'prison' 'entrance',
+  description "You can only see the wall of the prison from here. You're guessing that the kitchen is on the other side of the wall, as you can see the entrance to the prison a little further to the south.",
+has scenery;
+
+!----------------------------------------
+! T-handle hook
+!----------------------------------------
+Object hook "T-handle hook" room11
+with
+  name 't-handle' 'curved' 'hook' 'steel' 'bar' 't-shaped' 'handle',
+  description "It's a steel bar with a curved hook on one end and a T-shaped handle on the other. This is obviously used to lift the grate out of the manhole.",
+has;
+
+!========================================
+! Room 12: Dark Tunnel
+!========================================
+Object room12 "Dark Tunnel"
+with
+  description
+  [;
+    print_ret (string)TUNNEL_DESCRIPTION, (string)GOES_EAST_TO_WEST;
+  ],
+  e_to room08,
+  w_to room13,
+  before
+  [;
+    Hint:
+      if (room13 hasnt visited)
+        print_ret (string)HAVENT_BEEN_WEST_YET;
+  ],
+has;
+
+!========================================
+! Room 13: Dark Tunnel
+!========================================
+Object room13 "Dark Tunnel"
+with
+  description
+  [;
+    print_ret (string)TUNNEL_DESCRIPTION, (string)GOES_EAST_TO_WEST, " It then exits through a metal gate.";
+  ],
+  e_to room12,
+  w_to gate,
+  before
+  [;
+    Hint:
+      if (gate has locked)
+      {
+        if (gate hasnt general)
+          "Try opening the gate.";
+        print "Do what Scotty suggested";
+        if (TestScope(hook))
+          ". You've got what you need.";
+        else
+          ", but you'll need something strong. Explore the other end of the tunnel.";
+      }
+      if (gate hasnt open)
+        "Open the gate.";
+      "Freedom awaits. Head west.";
+  ],
+has;
+
+!----------------------------------------
+! Metal gate (floating object)
+!----------------------------------------
+Object gate "metal gate"
+with
+  name 'metal' 'gate',
+  description
+  [;
+    print "It's a rusty metal gate. Like everything else in this place, it looks like it's a hundred years old. You can see that ";
+    if (self has locked)
+      "it's locked.";
+    print "the lock has been broken off";
+    if (self has open)
+      " and the gate is now open.";
+    else
+      ", but the gate is still closed.";
+  ],
+  door_dir
+  [;
+    if (self in room13)
+      return w_to;
+    else
+      return e_to;
+  ],
+  door_to
+  [;
+    if (self in room13)
+      return room14;
+    else
+      return room13;
+  ],
+  before
+  [;
+    Open:
+      if (self has locked)
+      {
+        give self general;
+        "You can't. It's locked. Scotty gives it a shake and suggests, ~That lock looks a wee rusty. Maybe we could pry it open.~";
+      }
+    Pry:
+      if (self hasnt locked)
+        "You're wasting your time. It's already been pried open and the lock is broken off.";
+      if (second == nothing && hook in player)
+      {
+        print "(with the T-handle hook)^";
+        second = hook;
+      }
+      if (second == nothing)
+        "You'd need something strong to pry it open.";
+      if (second notin player)
+        "You're not carrying ", (the)second, ".";
+      if (second ~= hook)
+        "You can't very well pry the gate open with ", (a)second, ".";
+      give self ~locked;
+      "You try prying the gate open, but it won't budge. Scotty says, ~Let me help.~ Using your combined strength, the rusty lock pops open. You should now be able to open the gate.";
+    Pull, Push:
+      if (self has locked)
+        <<Open self>>;
+  ],
+  after
+  [;
+    Close:
+      "The gate squeaks as it closes.";
+    Open:
+      "The gate squeaks as it opens.";
+  ],
+  with_key dummy_key,
+  found_in room13 room14,
+has door lockable locked openable scenery;
+
+!========================================
+! Room 14: Outside Prison
+!========================================
+Object room14 "Outside Prison"
+with
+  description "You're now in the sunshine outside the prison. The gate from the sewer is to the east, but you don't want to go back there. You can see no man's land in the distance far to the south. It's got to be at least two miles away and you don't know whether Scotty will be able to make it with his injured leg. No man's land is pock-marked with small craters from grenades and other explosions and nothing grows there. If you can make it to one of the craters, you can rest up there, then crawl from crater to crater until you make it back to your own lines.",
+  e_to "Scotty pulls you back. ~If we go back there, the Turks will catch us.~ He points to the south. ~Home is that way.~",
+  s_to
+  [;
+    deadflag = 2;
+    "You and Scotty make sure the coast is clear and run for your lives. Scotty is still limping because of his leg injury, so you grab his arm and put it around your shoulder. If the Turks saw you, they paid you no attention, as anyone running towards the enemy lines must be one of theirs.^^As you approach the line of barbed wire marking the end of no man's land, an Aussie sticks his head above the trenches and sees you coming. He yells out to the others. ~Hey, don't shoot. It's Scotty and the lieutenant!~ A cheer goes up as you drop into the trench. Despite the heat, the smell, the flies, lice and mossies, it's good to be home amongst your mates.^^You later find out that Shorty made it back to the trenches with shrapnel in his stomach from the land mine and was transferred to one of the hospital ships moored in Anzac Cove. You plan to visit him as soon as you can. In the meantime, despite the failure of your mission, you make sure that all four men are mentioned in despatches for their bravery under enemy fire. Scotty gets a special mention for enabling your escape.";
+  ],
+  before
+  [;
+    Hint:
+      "Home awaits. Head south.";
+  ],
+has light;
+
+!========================================
+! Limbo (not used in this game)
+!========================================
+Object limbo;
+
+Object dummy_key;
+
+!========================================
+! Printing rules
+!========================================
+[ consultWord word i;
+  for (i=0:i<WordLength(word):i++)
+    print (char)LowerCase(WordAddress(word)->i);
+];
+
+[ firstConsultWord word i;
+  for (i=0:i<WordLength(word):i++)
+    if (i == 0)
+      print (char)UpperCase(WordAddress(word)->i);
+    else
+      print (char)LowerCase(WordAddress(word)->i);
+];
+
+!========================================
+! Other routines
+!========================================
+[ _UpdateDarkness p_silent _ceil _old_darkness _darkness;
+  if (location == thedark)
+    _old_darkness = true;
+  _ceil = ScopeCeiling(player);
+  if (_LookForLightInObj(_ceil, _ceil) == false)
+    _darkness = true;
+  if (_darkness ~= _old_darkness)
+    scope_modified = true;
+  if (_darkness)
+    location = thedark;
+  else
+    location = real_location;
+  if (_darkness ~= _old_darkness && p_silent == false)
+  {
+    new_line;
+    <Look>;
+  }
+];
+
+[ CantHitPipe;
+  if (second == nothing && stone in player)
+  {
+    print "(with the stone)^";
+    second = stone;
+  }
+  if (second == nothing)
+    "You hit the pipe with your hand, but you just end up with a sore hand.";
+  if (second notin player)
+    "You're not holding ", (the)second, ".";
+  if (second ~= stone)
+    "You hit the pipe with ", (the)second, ", but it's not hard enough to make a sound.";
+  rfalse;
+];
+
+[ LowerCase c; ! for ZSCII matching ISO 8859-1
+  switch (c)
+  {
+    'A' to 'Z': c = c + 32;
+    202, 204, 212, 214, 221: c--;
+    217, 218: c = c - 2;
+    158 to 160, 167, 168, 208 to 210: c = c - 3;
+    186 to 190, 196 to 200: c = c - 5 ;
+    175 to 180: c = c - 6;
+  }
+  return c;
+];
+
+[ UpperCase c; ! for ZSCII matching ISO 8859-1
+  switch (c)
+  {
+    'a' to 'z': c = c - 32;
+    201, 203, 211, 213, 220: c++;
+    215, 216: c = c + 2;
+    155 to 157, 164, 165, 205 to 207: c = c + 3;
+    181 to 185, 191 to 195: c = c + 5 ;
+    169 to 174: c = c + 6;
+  }
+  return c;
+];
+
+!========================================
+! Grammar
+!========================================
+Extend 'ask'
+  * 'about' topic -> VagueAsk
+  * 'for' noun -> VagueAskFor
+  * 'for' topic -> VagueAskFor;
+
+Extend 'blow' replace
+  * noun -> Blow
+  * 'on'/'onto' noun -> Blow
+  * 'out' noun -> Extinguish
+  * noun 'out' -> Extinguish;
+
+Extend 'eat' replace
+  * noun -> Eat;
+
+Extend only 'give' 'offer'
+  * held -> VagueGive;
+
+Extend 'lock' first
+  * noun -> Lock;
+
+Extend 'look'
+  * 'into' noun -> Search
+  * 'through' noun -> Examine
+  * 'under' noun -> LookUnder;
+
+Extend 'pry' replace
+  * noun -> Pry
+  * noun 'with' held -> Pry
+  * 'apart'/'open' noun 'with' held -> Pry
+  * noun 'apart'/'open' 'with' held -> Pry;
+
+Extend only 'put' first
+  * 'out' noun -> Extinguish
+  * noun 'out' -> Extinguish;
+
+Extend 'read' first
+  * noun -> Read;
+
+Extend only 'say' first
+  * topic -> Say;
+
+Extend only 'screw' replace
+  * noun -> Screw
+  * noun 'with' noun -> Screw
+  * 'in' noun  -> Screw
+  * 'in' noun 'with' noun -> Screw
+  * noun 'off'/'out' -> Unscrew
+  * noun 'off'/'out' 'with' noun -> Unscrew
+  * 'off'/'out' noun -> Unscrew
+  * 'off'/'out' noun 'with' noun-> Unscrew;
+
+Extend 'show' replace
+  * noun -> VagueShow
+  * creature noun -> Show reverse
+  * noun 'to' creature -> Show;
+
+Extend only 'speak' replace
+  * -> Talk
+  * creature -> Talk
+  * noun -> Talk
+  * 'to'/'with' creature -> Talk
+  * 'to'/'with' noun -> Talk
+  * 'to'/'with' creature 'about' topic -> Ask
+  * 'to'/'with' noun 'about' topic -> Ask;
+
+Extend 'unlock' first
+  * noun -> Unlock;
+
+Extend only 'unscrew' replace
+  * noun -> Unscrew
+  * noun 'with' noun -> Unscrew;
+
+Extend only 'attach' 'fasten' replace
+  * noun -> Attach
+  * noun 'to' noun -> Attach;
+
+Verb meta 'about' 'info'
+  * -> About;
+
+Verb 'beam'
+  * 'me' 'up' creature -> BeamMeUp;
+
+Verb 'bend' = 'attack';
+
+Verb 'connect' = 'attach';
+
+Verb meta 'credits'
+  * -> Credits;
+
+Verb 'detach' 'disconnect' 'unfasten'
+  * noun -> Detach
+  * noun 'from' noun -> Detach;
+
+Verb 'extinguish' 'douse' 'unlight'
+  * noun -> Extinguish;
+
+Verb 'hang'
+  * noun -> PutOn
+  * noun 'on'/'onto' noun -> PutOn;
+
+Verb meta 'help' 'instructions'
+  * -> Help;
+
+Verb 'hint' 'clue'
+  * -> Hint;
+
+Verb 'inspect' = 'examine';
+
+Verb 'lift' 'raise'
+  * noun -> Lift;
+
+Verb 'reflect' 'mirror'
+  * noun -> Reflect
+  * noun 'in'/'off'/'with' noun -> Reflect;
+
+Verb 'salute'
+  * creature -> Salute;
+
+Verb 'talk' 'babble' 'chat' 'communicate' 'converse' 'gab' 'gossip'
+  * -> Talk
+  * creature -> Talk
+  * noun -> Talk
+  * 'to'/'with' creature -> Talk
+  * 'to'/'with' noun -> Talk
+  * 'to'/'with' creature 'about' topic -> Ask
+  * 'to'/'with' noun 'about' topic -> Ask;
+
+Verb 'tap'
+  * noun -> Attack
+  * 'on' noun -> Attack
+  * noun 'with' held -> Attack
+  * 'on' noun 'with' held -> Attack;
+
+Verb 'thank'
+  * creature -> Thank;
+
+Verb 'use'
+  * noun -> Use;
+
+Verb 'xyzzy' 'plover' 'plugh' 'yoho'
+  * -> MagicWord;
+
+!========================================
+! Actions
+!========================================
+[ AboutSub;
+  print "This game was written for PunyComp 2026, which was held during December 2026. The theme required that the player character must communicate with someone they can't see in order to complete the game.^^The first idea that came to mind was the need to escape from a prison cell by communicating with an unseen inmate in the neighbouring cell. I didn't want to encourage the idea of criminals escaping from prison, but prisoners-of-war escaping from their captors seemed like fair game. I also liked the idea of both prisoners cooperating so that they could both escape. In order to do something that hadn't been done before, I developed a story set during the Gallipoli campaign of World War I. The prison is fictitious. There were no prisons at Gallipoli, but there were field hospitals and holding camps. I imagined this to be set in a building converted to a hospital with an unused outbuilding converted for holding wounded prisoners prior to transportation to Constantinople.^^";
+  <<Credits>>;
+];
+
+[ AttachSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't attach ", (ThatOrThose)noun, " to anything.";
+];
+
+[ BeamMeUpSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  print_ret (The)noun, " can't beam you up. Are you sure you're playing the right game?";
+];
+
+[ CreditsSub;
+  "Concept, game design and coding by Garry Francis.^Play testing by Charles Moore Jr, Gianluca Girelli, Javier Garza, KV, Larry Horsfield and miggis.";
+];
+
+[ DetachSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't detach ", (ThatOrThose)noun, " from anything.";
+];
+
+[ EatSub;
+  if (noun has animate)
+    return MSG_EAT_ANIMATE;
+  if (noun hasnt edible)
+    return MSG_EAT_INEDIBLE;
+  remove noun;
+  scope_modified = true;
+  run_after_routines_msg = MSG_EAT_DEFAULT;
+];
+
+[ ExtinguishSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't extinguish ", (ThatOrThose)noun, ".";
+];
+
+[ GoSub _prop;
+  if (selected_direction == ne_to or nw_to or se_to or sw_to)
+    "There are no diagonal directions in this game.";
+  _prop = selected_direction;
+#Iftrue RUNTIME_ERRORS > RTE_MINIMUM;
+  if (_prop == 0)
+    return _RunTimeError(ERR_INVALID_DIR_PROP);
+#Endif;
+  return GoDir(_prop);
+];
+
+[ HelpSub;
+  "Tell me what to do using simple commands starting with a verb.^^Use LOOK (or L) to refresh the location description. Identify all the objects in the description and EXAMINE (or X) each one. Read responses carefully for hints.^^Use compass directions (N, S, E, W, U and D) to move around. Draw a map as you go.^^Use GET or TAKE to take objects and DROP to drop them again. Use WEAR to wear things like clothing and REMOVE to remove anything that's currently worn. Use INVENTORY (or I) to see what you're carrying and wearing.^^Use AGAIN (or G) to repeat the last command.^^Use UNDO to undo the last command if you make a mistake.^^Use SAVE to save the game and RESTORE to restore it again. Use QUIT to end the game or RESTART to restart from the beginning.^^There are over 100 verbs that you can use, so if something doesn't work, try a different verb or a different way of doing things. Use HINT if you get stuck.^^For full instructions, see the game's home page at <https://warrigal.itch.io/ottoman-breakout>.";
+];
+
+[ HintSub;
+  "There's nothing to do here at the moment. Make sure you examine everything you find and draw a map to help you escape.";
+];
+
+[ LiftSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't lift ", (ThatOrThose)noun, ".";
+];
+
+[ LockSub k;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (noun hasnt lockable)
+  {
+    PrintMsg(MSG_LOCK_NOT_A_LOCK, 'lock');
+    rtrue;
+  }
+  if (noun has locked)
+  {
+    PrintMsg(MSG_LOCK_ALREADY_LOCKED);
+    rtrue;
+  }
+  if (noun has open)
+  {
+    PrintMsg(MSG_LOCK_CLOSE_FIRST);
+    rtrue;
+  }
+  k = RunRoutines(noun, with_key);
+  if (k == nothing)
+    "You can't see how to lock ", (ItOrThem)noun, ".";
+  if (second == nothing && k ~= nothing && k in player)
+  {
+    second = k;
+    print "(with ", (the)second, ")^";
+  }
+  if (second == nothing)
+    "You don't have the key.";
+  if (second ~= k)
+  {
+    PrintMsg(MSG_LOCK_KEY_DOESNT_FIT);
+    rtrue;
+  }
+  give noun locked;
+  run_after_routines_msg = MSG_LOCK_DEFAULT;
+  run_after_routines_arg_1 = 'lock';
+];
+
+[ LookUnderSub;
+  if (location == thedark)
+    "But it's dark.";
+  "You find nothing of interest.";
+];
+
+[ MagicWordSub;
+  "Are you trying to speak Turkish? If so, I'm afraid you failed dismally.";
+];
+
+[ PrySub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (AfterRoutines())
+    rtrue;
+  if (keep_silent)
+    rtrue;
+  "You can't pry ", (ThatOrThose)noun, " apart.";
+];
+
+[ ReadSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "There's nothing legible on ", (ThatOrThose)noun, ".";
+];
+
+[ ReflectSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't reflect ", (the)noun, ".";
+];
+
+[ SaluteSub;
+  if (noun == player)
+    "You can't salute yourself.";
+  if (RunLife(noun, ##Salute))
+    rtrue;
+  "There's no response from ", (the)noun, ".";
+];
+
+[ SaySub i;
+  if (consult_words == 0)
+    "You have nothing to say.";
+  print "~";
+  i = consult_from;
+  print (firstConsultWord)i++;
+  while (i < consult_from + consult_words)
+    print " ", (consultWord)i++;
+  print ".~^^";
+  wn = consult_from;
+  if (consult_words == 1 && NextWord() == 'xyzzy' or 'plover' or 'plugh' or 'yoho')
+    <<MagicWord>>;
+  if (AfterRoutines())
+    rtrue;
+  "Nothing happens.";
+];
+
+[ ScrewSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't screw ", (ThatOrThose)noun, ".";
+];
+
+[ ShowSub;
+  if (second == player)
+    <<Examine noun>>;
+  if (RunLife(second, ##Show) ~= 0)
+    rfalse;
+  return MSG_SHOW_DEFAULT;
+];
+
+[ TalkSub;
+  if (noun == nothing)
+    "You start talking to no one in particular.";
+  if (noun == player)
+    "You start talking to yourself, but it's a one-sided conversation.";
+  if (RunLife(noun, ##Talk))
+    rtrue;
+  print_ret (The)noun, " ", (IsOrAre)noun, " not very talkative.";
+];
+
+[ ThankSub;
+  if (noun == player)
+    "You start thanking yourself, then wonder what it is that you've done that's so worthy of thanking.";
+  if (RunLife(noun, ##Thank))
+    rtrue;
+  "Save you thanks for some other time.";
+];
+
+[ UnlockSub k;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  if (noun hasnt lockable)
+  {
+    PrintMsg(MSG_UNLOCK_NOT_A_LOCK, 'unlock');
+    rtrue;
+  }
+  if (noun hasnt locked)
+  {
+    PrintMsg(MSG_UNLOCK_ALREADY_UNLOCKED, 'unlock');
+    rtrue;
+  }
+  k = RunRoutines(noun, with_key);
+  if (k == nothing)
+    "You can't see how to unlock ", (ItOrThem)noun, ".";
+  if (second == nothing && k ~= nothing && k in player)
+  {
+    second = k;
+    print "(with ", (the)second, ")^";
+  }
+  if (second == nothing)
+    "You don't have the key.";
+  if (second ~= k)
+  {
+    PrintMsg(MSG_UNLOCK_KEY_DOESNT_FIT);
+    rtrue;
+  }
+  give noun ~locked;
+  run_after_routines_msg = MSG_UNLOCK_DEFAULT;
+  run_after_routines_arg_1 = 'unlock';
+];
+
+[ UnscrewSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You can't unscrew ", (ThatOrThose)noun, ".";
+];
+
+[ UseSub;
+  if (ObjectIsUntouchable(noun))
+    rtrue;
+  "You'll have to be more explicit than that.";
+];
+
+[ VagueAskSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to answer your questions.";
+  if (count == 1)
+    <<Ask npc noun>>;
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "ask, e.g. ASK MAN ABOUT DOG.";
+];
+
+[ VagueAskForSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to ask for anything.";
+  if (count == 1)
+      <<AskFor npc noun>>;
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "ask for ", (the)noun, ", e.g. ASK MAN FOR FOOD.";
+];
+
+[ VagueGiveSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to give anything to.";
+  if (count == 1)
+  {
+    print "(to ", (the)npc, ")^";
+    <<Give noun npc>>;
+  }
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "give ", (the)noun, " to, e.g. GIVE MAN FOOD or GIVE FOOD TO MAN.";
+];
+
+[ VagueShowSub x count npc;
+  objectloop (x in location && x has animate && x ~= player)
+  {
+    count++;
+    npc = x;
+  }
+  if (count == 0)
+    "There's no one here to show anything to.";
+  if (count == 1)
+  {
+    print "(to ", (the)npc, ")^";
+    <<Show noun npc>>;
+  }
+  print_ret (string)AS_THERE_ARE_MULTIPLE_CHARACTERS_HERE, "show ", (the)noun, " to, e.g. SHOW MAN ROCK or SHOW ROCK TO MAN.";
+];
+
+End;

@@ -1,0 +1,83 @@
+Ottoman Breakout
+By Garry Francis
+For Z-code interpreters
+
+Solution by Garry Francis
+----------------------------------------
+This is a minimal solution. You'll need to EXAMINE lots of things for this solution to make sense. Some optional (but significant) commands are shown in parentheses. These can be omitted once you know what to do.
+
+GET UP (you get off the bunk)
+(X SINK) (the plug hole drains directly into a metal pipe)
+X PIPE (there's a cloth stuffed between the wall and the pipe)
+GET CLOTH (it's wrapped around something hard)
+UNWRAP IT (a stone falls on the floor)
+GET STONE
+TAP ON PIPE WITH STONE (tapping from other end of pipe stops for a moment)
+Z (you hear 'LOOK' tapped on pipe in Morse code)
+Z (you hear 'UNDER' tapped on pipe in Morse code)
+Z (you hear 'BUNK'  tapped on pipe in Morse code)
+LOOK UNDER BUNK (you see inscription on wall and metal cover)
+X INSCRIPTION (it looks like Turkish, you hear someone walking down corridor)
+READ IT ('MUTFAGIN ALTINDAKI TUNEL', Scotty can read Turkish, you door open)
+Z (you hear mumbling of voices down corridor)
+Z (you hear clang of door closing)
+Z (guard arrives outside your door, "You have good sleep?")
+Z (guard leaves meal on shelf, "Eat food so you strong for firing squad")
+Z (he was joking)
+Z (guard seems friendly, maybe you can talk to him)
+(TALK TO GUARD) (maybe ask about his name)
+(ASK GUARD ABOUT NAME) (his name is Mustafa)
+(ASK ABOUT ahmet, allies, ANZAC, aussie, cell, constantinople, cricket, doctor, empire, food, friend, front, german, grandmother, himself, hospital, istanbul, kiwi, me, mustafa, new zealand, prison, turk, war and synonyms)
+Z ("You eat now. I come back later.")
+(L) (guard left plate with food and bread knife, guard walks down corridor)
+(X FOOD) (bread roll, lump of butter, olives and processed meat, guard has gone)
+(EAT IT)
+GET KNIFE
+(X IT) (it's a bread knife with blunt rounded end)
+UNSCREW COVER WITH KNIFE (you can now hear Scotty on the other side)
+(TALK TO SCOTTY) (he tells you what happened to Bluey, Curly and Shorty)
+(ASK SCOTTY ABOUT ahmet, bluey, bucket, bunk, cell, curly, dancing, escape, guards, hamish, himself, inscription, key, leg, me, mustafa, pipe, prison, shorty, sink, turk and synonyms)
+TELL SCOTTY ABOUT INSCRIPTION (Scotty pushes his shaving mirror thru air vent)
+GET MIRROR
+REFLECT INSCRIPTION WITH MIRROR ('TUNNEL UNDER KITCHEN', Scotty asks for mirror)
+GIVE MIRROR TO SCOTTY (he sees keys outside his cell, but can't reach them)
+(X BUCKET) (it has a wire handle)
+(GET HANDLE) (you can't, it's attached to the bucket, but you can detach it)
+DETACH WIRE FROM BUCKET
+GIVE IT TO SCOTTY (Scotty uses it to get keys, opens his door, then opens yours)
+N
+E
+E
+(S) (the cell is locked)
+ASK SCOTTY FOR KEYS
+UNLOCK DOOR WITH KEYS
+OPEN IT
+S
+GET CANDLE
+N
+N
+GET MATCHES
+LIGHT CANDLE WITH MATCHES
+X FLOOR (one of the flagstones is loose)
+LIFT FLAGSTONE (Scotty helps, you reveal an opening into the sewer)
+D (it's dark if you haven't lit the candle)
+E
+U (Scotty stays behind)
+(U) (the grate is closed)
+(OPEN GRATE) (it's heavy, try pushing it)
+PUSH GRATE
+U
+GET HOOK
+D
+(PULL GRATE)
+D ("Welcome back lootenant.")
+W
+W
+W
+(W) (the metal gate is closed)
+(OPEN GATE) (Scotty suggests prying it open)
+PRY GATE WITH HOOK (Scotty helps and the lock pops off)
+OPEN GATE
+W
+S
+***THE END***
